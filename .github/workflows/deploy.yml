@@ -3,7 +3,6 @@ name: Refresh and deploy
 on:
   push:
     branches: [main]
-    paths-ignore: ['public/data/**']
   schedule:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
