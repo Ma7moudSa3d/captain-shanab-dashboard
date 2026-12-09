@@ -103,7 +103,7 @@ function Overview() {
         const iso = isoFromOffset(i);
         const dated = upcoming.filter((u) => u.day === iso);
         if (i === 0 || dated.length) {
-            rows.push({ key: `${iso}-series`, day: iso, title: dailySeries.name, sub: `${dailySeries.time} · سلسلة يومية`, tone: i === 0 ? 'live' : 'wait' });
+            rows.push({ key: `${iso}-series`, day: iso, title: dailySeries.name, sub: `${dailySeries.time} · سلسلة يومية${i === 0 ? '' : ' · مخطط'}`, tone: i === 0 ? 'live' : 'wait' });
         }
         dated.forEach((u) => rows.push({ key: `${iso}-${u.title}`, day: iso, title: u.title, sub: `6 م · ${u.label}`, tone: 'wait' }));
     }
@@ -133,7 +133,7 @@ function Overview() {
             <div className="panel">
                 <div className="panel-head">
                     <h2>أقرب اللي جاي</h2>
-                    <span className="panel-sub">سلسلة كل يوم 4 م · حلقات 6 م</span>
+                    <span className="panel-sub">سلسلة كل يوم 5 م · حلقات 6 م</span>
                 </div>
                 <ul className="now-list">
                     {next.map((u) => {
@@ -160,9 +160,9 @@ function Overview() {
                         <i className="dot dot-live" />
                         <div>
                             <p className="now-title">سلسلة «{dailySeries.name}»</p>
-                            <p className="now-detail">{dailySeries.note} أول يوم لسه مش متأكد.</p>
+                            <p className="now-detail">{dailySeries.note} الحلقة 01 نزلت 9 ديسمبر، والباقي مخطط.</p>
                         </div>
-                        <span className="chip chip-ghost">{dailySeries.cadence} 4 م</span>
+                        <span className="chip chip-ghost">{dailySeries.cadence} 5 م</span>
                     </li>
                     <li>
                         <i className="dot dot-live" />
@@ -203,7 +203,7 @@ function Overview() {
                     <span className="week-name">{d.day}</span>
                     <span className="week-date">{d.date}</span>
                     <div className="week-items">
-                        <span className="week-chip week-series">يومي 4 م</span>
+                        {Number(d.date) >= 9 ? <span className="week-chip week-series">{Number(d.date) === 9 ? 'يومي 5 م' : 'يومي 5 م · مخطط'}</span> : null}
                         {d.items.map((it) => <span key={it.label} className={`week-chip week-${it.tone}`}>{it.label}</span>)}
                     </div>
                 </div>)}
@@ -273,7 +273,7 @@ function Schedule() {
                     {cells.map((day, i) => <div className={`cal-cell${day === 9 ? ' cal-today' : ''}${day && (calendar[day] || day >= dailySeries.from) ? ' cal-has' : ''}`} key={i}>
                         {day ? <span className="cal-day">{day}</span> : null}
                         {day && day >= dailySeries.from
-                            ? <span className="cal-entry cal-series">يومي 4 م · مبدئي</span>
+                            ? <span className="cal-entry cal-series">{day === 9 ? 'يومي 5 م' : 'يومي 5 م · مخطط'}</span>
                             : null}
                         {day && calendar[day]
                             ? calendar[day].map((e) => <span key={e.label} className={`cal-entry cal-${e.tone}`}>{e.label}</span>)
@@ -284,9 +284,9 @@ function Schedule() {
             <div className="cal-legend">
                 <span><i className="dot dot-ready" />اتنشر</span>
                 <span><i className="dot dot-live" />جاي</span>
-                <span><i className="dot dot-idle" />سلسلة يومية 4 م · مبدئي</span>
+                <span><i className="dot dot-idle" />سلسلة يومية 5 م · مخطط</span>
             </div>
-            <p className="cal-note">أول يوم للسلسلة اليومية لسه مش متأكد، فالمواعيد دي مبدئية من 9 ديسمبر.</p>
+            <p className="cal-note">الحلقة 01 نزلت 9 ديسمبر الساعة 5 م. باقي الأيام مخطط، مش مجدول، لحد ما يتأكد على يوتيوب، ويوتيوب حاطط حد لعدد الفيديوهات اللي بتترفع في اليوم.</p>
         </div>
         <p className="page-foot">الجدول ده خطة، وبيتظبط لما ميعاد يتأكد. مش وعد بنشر في اللحظة دي بالظبط.</p>
     </>;

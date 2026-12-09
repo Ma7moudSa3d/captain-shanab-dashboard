@@ -4,10 +4,10 @@
 export const meta = {
     channel: 'كابتن شنب',
     handle: '@captain.shanab',
-    tagline: 'قصص كورة متحركة · سلسلة كل يوم 4 م · حلقة كل سبت وتلات 6 م',
+    tagline: 'قصص كورة متحركة · سلسلة كل يوم 5 م · حلقة كل سبت وتلات 6 م',
     youtube: 'https://www.youtube.com/@captain.shanab',
     tiktok: 'https://www.tiktok.com/@captain.shanab',
-    cadence: 'كل يوم 4 م · سبت وتلات 6 م',
+    cadence: 'كل يوم 5 م · سبت وتلات 6 م',
     readAt: '4:03 ص · الأربعاء 9 ديسمبر 2026',
     readShort: '4:03 ص · 9 ديسمبر',
     refresh: '15 دقيقة',
@@ -17,7 +17,7 @@ export const today = '2026-12-09';
 
 export const dailySeries = {
     name: 'انت فين يا نجم',
-    time: '4 م القاهرة',
+    time: '5 م القاهرة',
     cadence: 'كل يوم',
     from: 9, // first day shown on the calendar
     note: 'شورتس قصيرة، لاعيب كان باين عليه يبقى نجم كبير ووصل لدوري غريب.',
