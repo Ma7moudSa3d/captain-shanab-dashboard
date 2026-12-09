@@ -33,7 +33,9 @@ function buildNumbers(ch: ReturnType<typeof useChannel>): { rows: Num[]; stamp: 
     const stamp = stampFrom(ch?.fetched_at);
     const live = ch?.channel;
     if (!live || !stamp) return { rows: fallbackNumbers, stamp: null, stale: false };
-    const src = ch?.stale ? 'قراءة قديمة' : 'من يوتيوب';
+    const ageMin = (Date.now() - new Date(ch?.fetched_at ?? 0).getTime()) / 60000;
+    const late = Boolean(ch?.stale) || !(ageMin <= 30);
+    const src = late ? 'قراءة قديمة' : 'من يوتيوب';
     const subs = live.hidden_subscriber_count ? 'مخفي' : (live.subscribers ?? '—');
     // يوتيوب ما بيديش إجمالي المشاهدات من غير API، فبنقول الرقم اللي إحنا شايفينه بصراحة
     const totalViews = live.views;
@@ -48,7 +50,7 @@ function buildNumbers(ch: ReturnType<typeof useChannel>): { rows: Num[]; stamp: 
             { label: 'متابعين تيك توك', value: '—', note: 'مش متوصل بعد', series: null },
         ],
         stamp,
-        stale: Boolean(ch?.stale),
+        stale: late,
     };
 }
 
@@ -108,7 +110,7 @@ function Overview() {
     const next = rows.slice(0, 6);
     return <>
         <div className="kpi-grid">{numberRows.map((n) => <KpiCard key={n.label} n={n} />)}</div>
-        {stale ? <p className="empty-line">آخر قراءة من يوتيوب فشلت، فالأرقام دي آخر قراءة سليمة ومش محدثة.</p> : null}
+        {stale ? <p className="empty-line">الأرقام دي أقدم من 30 دقيقة، والتحديث التلقائي متأخر. دي آخر قراءة سليمة، مش رقم النهاردة.</p> : null}
 
         {work.length ? <div className="panel">
             <div className="panel-head">
@@ -182,7 +184,7 @@ function Overview() {
                         <i className="dot dot-wait" />
                         <div>
                             <p className="now-title">الأرقام بتتقرا كل {meta.refresh}</p>
-                            <p className="now-detail">آخر قراءة {meta.readAt}.</p>
+                            <p className="now-detail">آخر قراءة {stampFrom(ch?.fetched_at)?.short ?? 'مش متاحة'}.</p>
                         </div>
                         <span className="chip chip-ghost">تلقائي</span>
                     </li>
@@ -293,7 +295,7 @@ function Schedule() {
 export function App() {
     const route = useRoute();
     const ch = useChannel();
-    const { rows: numberRows, stamp } = buildNumbers(ch);
+    const { rows: numberRows, stamp, stale: lateAll } = buildNumbers(ch);
     const lastUpdate = stamp ? stamp.short : meta.readShort;
     return <div className="app" dir="rtl" lang="ar">
         <aside className="side">
@@ -314,7 +316,7 @@ export function App() {
                 <a href={meta.youtube} target="_blank" rel="noreferrer">يوتيوب <Icon name="external" /></a>
                 <a href={meta.tiktok} target="_blank" rel="noreferrer">تيك توك <Icon name="external" /></a>
                 <p className="stamp"><Icon name="clock" /> آخر تحديث {lastUpdate}</p>
-                <p className="stamp"><Icon name="refresh" /> بيتحدث كل {meta.refresh}</p>
+                <p className="stamp"><Icon name="refresh" /> {lateAll ? 'التحديث متأخر، الأرقام قديمة' : `بيتحدث كل ${meta.refresh}`}</p>
             </div>
         </aside>
         <div className="main">
@@ -334,7 +336,7 @@ export function App() {
                         : <><SecHead title="نظرة عامة" hint="أرقام القناة، وأقرب اللي جاي" /><Overview /></>}
             </main>
             <footer className="foot">
-                الأرقام من يوتيوب، آخر قراءة {stamp ? stamp.short : meta.readAt}. الصفحة بتسحب الأرقام كل {meta.refresh}، والوقت اللي فوق هو وقت القراءة الفعلي. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
+                الأرقام من يوتيوب، آخر قراءة {stamp ? stamp.short : meta.readAt}. الصفحة بتسحب الأرقام كل {meta.refresh} لما التحديث شغال، والوقت اللي فوق هو وقت القراءة الفعلي{lateAll ? '، وهو أقدم من 30 دقيقة' : ''}. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
             </footer>
         </div>
     </div>;
