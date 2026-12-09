@@ -72,6 +72,8 @@ function SecHead({ title, hint }: { title: string; hint: string }) {
     </div>;
 }
 
+const seriesTag = (d: number) => (d === 9 ? '' : d >= 10 && d <= 13 ? ' · مجدول' : ' · مخطط');
+
 const AR_DAYS = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
 const AR_MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
 
@@ -103,7 +105,7 @@ function Overview() {
         const iso = isoFromOffset(i);
         const dated = upcoming.filter((u) => u.day === iso);
         if (i === 0 || dated.length) {
-            rows.push({ key: `${iso}-series`, day: iso, title: dailySeries.name, sub: `${dailySeries.time} · سلسلة يومية${i === 0 ? '' : ' · مخطط'}`, tone: i === 0 ? 'live' : 'wait' });
+            rows.push({ key: `${iso}-series`, day: iso, title: dailySeries.name, sub: `${dailySeries.time} · سلسلة يومية${seriesTag(Number(iso.slice(8)))}`, tone: i === 0 ? 'live' : 'wait' });
         }
         dated.forEach((u) => rows.push({ key: `${iso}-${u.title}`, day: iso, title: u.title, sub: `6 م · ${u.label}`, tone: 'wait' }));
     }
@@ -203,7 +205,7 @@ function Overview() {
                     <span className="week-name">{d.day}</span>
                     <span className="week-date">{d.date}</span>
                     <div className="week-items">
-                        {Number(d.date) >= 9 ? <span className="week-chip week-series">{Number(d.date) === 9 ? 'يومي 5 م' : 'يومي 5 م · مخطط'}</span> : null}
+                        {Number(d.date) >= 9 ? <span className="week-chip week-series">{`يومي 5 م${seriesTag(Number(d.date))}`}</span> : null}
                         {d.items.map((it) => <span key={it.label} className={`week-chip week-${it.tone}`}>{it.label}</span>)}
                     </div>
                 </div>)}
@@ -273,7 +275,7 @@ function Schedule() {
                     {cells.map((day, i) => <div className={`cal-cell${day === 9 ? ' cal-today' : ''}${day && (calendar[day] || day >= dailySeries.from) ? ' cal-has' : ''}`} key={i}>
                         {day ? <span className="cal-day">{day}</span> : null}
                         {day && day >= dailySeries.from
-                            ? <span className="cal-entry cal-series">{day === 9 ? 'يومي 5 م' : 'يومي 5 م · مخطط'}</span>
+                            ? <span className="cal-entry cal-series">{`يومي 5 م${seriesTag(day)}`}</span>
                             : null}
                         {day && calendar[day]
                             ? calendar[day].map((e) => <span key={e.label} className={`cal-entry cal-${e.tone}`}>{e.label}</span>)
@@ -284,9 +286,9 @@ function Schedule() {
             <div className="cal-legend">
                 <span><i className="dot dot-ready" />اتنشر</span>
                 <span><i className="dot dot-live" />جاي</span>
-                <span><i className="dot dot-idle" />سلسلة يومية 5 م · مخطط</span>
+                <span><i className="dot dot-idle" />سلسلة يومية 5 م</span>
             </div>
-            <p className="cal-note">الحلقة 01 نزلت 9 ديسمبر الساعة 5 م. باقي الأيام مخطط، مش مجدول، لحد ما يتأكد على يوتيوب، ويوتيوب حاطط حد لعدد الفيديوهات اللي بتترفع في اليوم.</p>
+            <p className="cal-note">الحلقة 01 نزلت 9 ديسمبر الساعة 5 م. من 10 لـ13 ديسمبر مجدول، ومن 14 ديسمبر مخطط لحد ما يتأكد على يوتيوب.</p>
         </div>
         <p className="page-foot">الجدول ده خطة، وبيتظبط لما ميعاد يتأكد. مش وعد بنشر في اللحظة دي بالظبط.</p>
     </>;

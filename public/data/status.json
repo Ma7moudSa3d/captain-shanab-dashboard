@@ -1,18 +1,81 @@
 {
-  "updated_at": "2026-12-09T22:00:00+02:00",
+  "updated_at": "2026-12-09T22:15:00+02:00",
   "source": "instinct",
   "working_on": [
-    { "id": "where-are-you", "title": "سلسلة «انت فين يا نجم»", "state": "in_progress", "detail": "01 نزلت النهاردة 5 م. 02 لـ05 مجدولين من 10 لـ13 ديسمبر 5 م. يوتيوب وصل حد الرفع اليومي، فباقي الحلقات بتتحمّل من بكرة بعد 6:30 م، ومواعيد النشر مش بتتغير.", "badge": "01 نزلت" },
-    { "id": "neymar-shorts", "title": "شورتات نيمار الثلاثة", "state": "in_progress", "detail": "الأولى نزلت النهاردة 6 م، والتانية والتالتة 10 و11 ديسمبر 6 م.", "badge": "6 م" },
-    { "id": "dembele", "title": "ديمبيليه", "state": "scheduled", "detail": "مجدول السبت 19 ديسمبر 6 م.", "badge": "19 ديسمبر" },
-    { "id": "enrique", "title": "إنريكي", "state": "scheduled", "detail": "العنوان والوصف والفصول والثمنيل جاهزين.", "badge": "جاهز" },
-    { "id": "reels", "title": "ريلز أدريانو وإنريكي", "state": "scheduled", "detail": "اتبدّلوا في فولدراتهم، والمراجعة الجاية 15 ديسمبر.", "badge": "15 ديسمبر" },
-    { "id": "tiktok", "title": "حساب تيك توك", "state": "in_progress", "detail": "الشغل عليه بيكمل بكرة الصبح.", "badge": "بكرة" }
+    {
+      "id": "where-are-you",
+      "title": "سلسلة «انت فين يا نجم»",
+      "state": "in_progress",
+      "detail": "01 نزلت النهاردة 5 م. 02 لـ05 مجدولين من 10 لـ13 ديسمبر 5 م. يوتيوب وصل حد الرفع اليومي، فباقي الحلقات بتتحمّل من بكرة بعد 6:30 م، ومواعيد النشر مش بتتغير.",
+      "badge": "01 نزلت"
+    },
+    {
+      "id": "neymar-shorts",
+      "title": "شورتات نيمار الثلاثة",
+      "state": "in_progress",
+      "detail": "الأولى نزلت النهاردة 6 م، والتانية والتالتة 10 و11 ديسمبر 6 م.",
+      "badge": "6 م"
+    },
+    {
+      "id": "dembele",
+      "title": "ديمبيليه",
+      "state": "scheduled",
+      "detail": "مجدول السبت 19 ديسمبر 6 م.",
+      "badge": "19 ديسمبر"
+    },
+    {
+      "id": "enrique",
+      "title": "إنريكي",
+      "state": "scheduled",
+      "detail": "العنوان والوصف والفصول والثمبنيل جاهزين. مستني إنه يرفع الفيلم بنفسه.",
+      "badge": "مستني رفعك"
+    },
+    {
+      "id": "zaha",
+      "title": "زهاه (22 ديسمبر)",
+      "state": "scheduled",
+      "detail": "الحلقة دي هو اللي هيرفعها. سألته لو عايزني أجهّز العنوان والوصف والثمبنيل، ومستني رده.",
+      "badge": "مستني رده"
+    },
+    {
+      "id": "reels",
+      "title": "ريلز أدريانو وإنريكي",
+      "state": "scheduled",
+      "detail": "اتبدّلوا في فولدراتهم، والمراجعة الجاية 15 ديسمبر.",
+      "badge": "15 ديسمبر"
+    },
+    {
+      "id": "tiktok",
+      "title": "حساب تيك توك",
+      "state": "in_progress",
+      "detail": "الشغل عليه بيكمل بكرة الصبح.",
+      "badge": "بكرة"
+    }
   ],
   "schedule": [
-    { "date": "2026-12-12", "title": "أدريانو", "kind": "video", "state": "scheduled" },
-    { "date": "2026-12-15", "title": "إنريكي", "kind": "video", "state": "scheduled" },
-    { "date": "2026-12-19", "title": "ديمبيليه", "kind": "video", "state": "scheduled" },
-    { "date": "2026-12-26", "title": "تراوتمان", "kind": "video", "state": "scheduled" }
+    {
+      "date": "2026-12-12",
+      "title": "أدريانو",
+      "kind": "video",
+      "state": "scheduled"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "إنريكي",
+      "kind": "video",
+      "state": "scheduled"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "ديمبيليه",
+      "kind": "video",
+      "state": "scheduled"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "تراوتمان",
+      "kind": "video",
+      "state": "scheduled"
+    }
   ]
 }
