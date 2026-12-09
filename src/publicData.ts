@@ -4,7 +4,7 @@
 export const meta = {
     channel: 'كابتن شنب',
     handle: '@captain.shanab',
-    tagline: 'قصص كورة متحركة · سلسلة كل يوم 5 م · حلقة كل سبت وتلات 6 م',
+    tagline: 'قصص كورة متحركة',
     youtube: 'https://www.youtube.com/@captain.shanab',
     tiktok: 'https://www.tiktok.com/@captain.shanab',
     cadence: 'كل يوم 5 م · سبت وتلات 6 م',

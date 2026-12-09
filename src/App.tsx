@@ -7,8 +7,6 @@ type SectionId = 'overview' | 'videos' | 'schedule';
 
 const SECTIONS: { id: SectionId; label: string; icon: string }[] = [
     { id: 'overview', label: 'نظرة عامة', icon: 'grid' },
-    { id: 'videos', label: 'الفيديوهات', icon: 'play' },
-    { id: 'schedule', label: 'الجدول', icon: 'calendar' },
 ];
 
 function Icon({ name }: { name: string }) {
@@ -132,86 +130,6 @@ function Overview() {
             </ul>
         </div> : null}
 
-        <div className="row-2">
-            <div className="panel">
-                <div className="panel-head">
-                    <h2>أقرب اللي جاي</h2>
-                    <span className="panel-sub">سلسلة كل يوم 5 م · حلقات 6 م</span>
-                </div>
-                <ul className="now-list">
-                    {next.map((u) => {
-                        const d = daysFrom(u.day);
-                        return <li key={u.key}>
-                            <i className={`dot dot-${u.tone}`} />
-                            <div>
-                                <p className="now-title">{u.title}</p>
-                                <p className="now-detail">{dayLabel(u.day)} · {u.sub}</p>
-                            </div>
-                            <span className="chip chip-ghost">{d === 0 ? 'النهاردة' : d === 1 ? 'بكرة' : `بعد ${d} يوم`}</span>
-                        </li>;
-                    })}
-                </ul>
-            </div>
-
-            <div className="panel">
-                <div className="panel-head">
-                    <h2>القناة</h2>
-                    <span className="panel-sub">{meta.cadence}</span>
-                </div>
-                <ul className="now-list">
-                    <li>
-                        <i className="dot dot-live" />
-                        <div>
-                            <p className="now-title">سلسلة «{dailySeries.name}»</p>
-                            <p className="now-detail">{dailySeries.note} الحلقة 01 نزلت 9 ديسمبر، و02 لـ05 مجدولين، والباقي مخطط.</p>
-                        </div>
-                        <span className="chip chip-ghost">{dailySeries.cadence} 5 م</span>
-                    </li>
-                    <li>
-                        <i className="dot dot-live" />
-                        <div>
-                            <p className="now-title">سلسلة «هو فيه توقف دولي هنا ولا ايه؟»</p>
-                            <p className="now-detail">حلقة كل أول وتالت سبت في الشهر، 6 م.</p>
-                        </div>
-                        <span className="chip chip-ghost">حلقة</span>
-                    </li>
-                    <li>
-                        <i className="dot dot-idle" />
-                        <div>
-                            <p className="now-title">تيك توك</p>
-                            <p className="now-detail">الحساب موجود، والأرقام لسه مش متوصلة بالصفحة.</p>
-                        </div>
-                        <span className="chip chip-ghost">مش متوصل</span>
-                    </li>
-                    <li>
-                        <i className="dot dot-wait" />
-                        <div>
-                            <p className="now-title">الأرقام بتتقرا من يوتيوب</p>
-                            <p className="now-detail">آخر قراءة {stampFrom(ch?.fetched_at)?.short ?? 'مش متاحة'}.</p>
-                        </div>
-                        <span className="chip chip-ghost">آخر قراءة</span>
-                    </li>
-                </ul>
-                <p className="panel-foot">الصفحة دي بتتحدث لوحدها من يوتيوب، ومش بتعرض أي رقم مش مقروء من مصدره.</p>
-            </div>
-        </div>
-
-        <div className="panel">
-            <div className="panel-head">
-                <h2>الأسبوع الجاري</h2>
-                <span className="panel-sub">8 — 14 ديسمبر</span>
-            </div>
-            <div className="week">
-                {week.map((d) => <div className={`week-day has`} key={d.date}>
-                    <span className="week-name">{d.day}</span>
-                    <span className="week-date">{d.date}</span>
-                    <div className="week-items">
-                        {Number(d.date) >= 9 ? <span className="week-chip week-series">{`يومي 5 م${seriesTag(Number(d.date))}`}</span> : null}
-                        {d.items.map((it) => <span key={it.label} className={`week-chip week-${it.tone}`}>{it.label}</span>)}
-                    </div>
-                </div>)}
-            </div>
-        </div>
     </>;
 }
 
@@ -330,16 +248,13 @@ export function App() {
                 </div>
                 <div className="topbar-right">
                     <span className="top-chip"><b>{numberRows[0].value}</b> مشترك</span>
-                    <span className="top-chip top-chip-quiet">{meta.cadence}</span>
                 </div>
             </header>
             <main className="content">
-                {route === '/videos' ? <><SecHead title="الفيديوهات" hint="اللي منشور واللي جاي، بالتواريخ" /><Videos /></>
-                    : route === '/schedule' ? <><SecHead title="الجدول" hint="ديسمبر 2026 · سبت وتلات 6 م" /><Schedule /></>
-                        : <><SecHead title="نظرة عامة" hint="أرقام القناة، وأقرب اللي جاي" /><Overview /></>}
+                <><SecHead title="نظرة عامة" hint="آخر أرقام اتقرت" /><Overview /></>
             </main>
             <footer className="foot">
-                الأرقام من يوتيوب، آخر قراءة {stamp ? stamp.short : meta.readAt}. الأرقام بتتحدث لما القراءة التلقائية تشتغل، ومفيش ميعاد مضمون، والوقت اللي فوق هو وقت القراءة الفعلي{lateAll ? '، وهو أقدم من 30 دقيقة' : ''}. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
+                آخر قراءة من يوتيوب {stamp ? stamp.short : meta.readAt}. الأرقام دي مش متحدثة دلوقتي. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
             </footer>
         </div>
     </div>;
