@@ -32,10 +32,10 @@ jobs:
         run: node scripts/fetch-youtube.mjs
       - name: Commit the fresh numbers
         run: |
-          if ! git diff --quiet public/data/channel.json; then
+          if [ -f public/data/channel.json ] && ! git diff --quiet -- public/data/channel.json; then
             git config user.name "instinct-bot"
             git config user.email "actions@users.noreply.github.com"
-            git add public/data/channel.json
+            git add -- public/data/channel.json
             git commit -m "data: refresh channel numbers"
             git push
           fi

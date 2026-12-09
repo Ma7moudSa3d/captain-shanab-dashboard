@@ -1,0 +1,31 @@
+{
+  "fetched_at": "2026-12-09T02:17:34.166Z",
+  "stale": false,
+  "stats_source": "youtube-rss",
+  "channel_read_at": "2026-12-09T02:17:34.824Z",
+  "channel": {
+    "id": "UCrIDts22c7LOnm2c-N4Dfmw",
+    "title": "كابتن شنب",
+    "handle": "@captain.shanab",
+    "description": "",
+    "avatar": "https://yt3.googleusercontent.com/IVfEaYVCAAiY25MUWfqp3ll2wFGp2ppq88Ym_bzCjHqPU1arlyjZr4ykXnEhZQLM6VDYBRUIPg=s900-c-k-c0x00ffffff-no-rj",
+    "banner": null,
+    "subscribers": "2",
+    "hidden_subscriber_count": false,
+    "views": null,
+    "video_count": "1"
+  },
+  "videos": [
+    {
+      "id": "Wgy3Y0Gg8Wk",
+      "title": "كابتن شنب · قصة نيمار — من موجي داس كروزس لحد ماراكانا",
+      "published_at": "2026-12-08T16:00:22+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/Wgy3Y0Gg8Wk/hqdefault.jpg",
+      "views": "47",
+      "likes": "1",
+      "comments": null,
+      "privacy": "public"
+    }
+  ]
+}
