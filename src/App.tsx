@@ -162,7 +162,7 @@ function Overview() {
                         <i className="dot dot-live" />
                         <div>
                             <p className="now-title">سلسلة «{dailySeries.name}»</p>
-                            <p className="now-detail">{dailySeries.note} الحلقة 01 نزلت 9 ديسمبر، والباقي مخطط.</p>
+                            <p className="now-detail">{dailySeries.note} الحلقة 01 نزلت 9 ديسمبر، و02 لـ05 مجدولين، والباقي مخطط.</p>
                         </div>
                         <span className="chip chip-ghost">{dailySeries.cadence} 5 م</span>
                     </li>
