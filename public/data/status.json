@@ -1,0 +1,14 @@
+{
+  "updated_at": "2026-12-09T04:05:00+02:00",
+  "source": "instinct",
+  "working_on": [
+    { "id": "trautmann", "title": "تراوتمان", "state": "scheduled", "detail": "الفيلم اتسلّم، والنشر السبت 26 ديسمبر 6 م.", "badge": "26 ديسمبر" },
+    { "id": "dembele", "title": "ديمبيليه", "state": "scheduled", "detail": "مجدول السبت 19 ديسمبر 6 م.", "badge": "19 ديسمبر" }
+  ],
+  "schedule": [
+    { "date": "2026-12-12", "title": "أدريانو", "kind": "video", "state": "scheduled" },
+    { "date": "2026-12-15", "title": "إنريكي", "kind": "video", "state": "scheduled" },
+    { "date": "2026-12-19", "title": "ديمبيليه", "kind": "video", "state": "scheduled" },
+    { "date": "2026-12-26", "title": "تراوتمان", "kind": "video", "state": "scheduled" }
+  ]
+}

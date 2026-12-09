@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1440, height: 1000 }, deviceScaleFactor: 2 });
+await p.goto('http://127.0.0.1:8899/index.html', { waitUntil: 'load' });
+await p.waitForTimeout(900);
+console.log(await p.evaluate(() => document.querySelector('.kpi-grid')?.innerText.replace(/\n/g,' | ')));
+console.log('stamp:', await p.evaluate(() => [...document.querySelectorAll('.stamp')].map(s=>s.innerText).join(' || ')));
+console.log('top:', await p.evaluate(() => document.querySelector('.topbar-right')?.innerText.replace(/\n/g,' ')));
+await p.screenshot({ path: '/downloads/pub-live-1440.png', fullPage: true });
+await b.close();
