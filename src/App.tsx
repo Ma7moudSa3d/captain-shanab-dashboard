@@ -183,10 +183,10 @@ function Overview() {
                     <li>
                         <i className="dot dot-wait" />
                         <div>
-                            <p className="now-title">الأرقام بتتقرا كل {meta.refresh}</p>
+                            <p className="now-title">الأرقام بتتقرا من يوتيوب</p>
                             <p className="now-detail">آخر قراءة {stampFrom(ch?.fetched_at)?.short ?? 'مش متاحة'}.</p>
                         </div>
-                        <span className="chip chip-ghost">تلقائي</span>
+                        <span className="chip chip-ghost">آخر قراءة</span>
                     </li>
                 </ul>
                 <p className="panel-foot">الصفحة دي بتتحدث لوحدها من يوتيوب، ومش بتعرض أي رقم مش مقروء من مصدره.</p>
@@ -316,7 +316,7 @@ export function App() {
                 <a href={meta.youtube} target="_blank" rel="noreferrer">يوتيوب <Icon name="external" /></a>
                 <a href={meta.tiktok} target="_blank" rel="noreferrer">تيك توك <Icon name="external" /></a>
                 <p className="stamp"><Icon name="clock" /> آخر تحديث {lastUpdate}</p>
-                <p className="stamp"><Icon name="refresh" /> {lateAll ? 'التحديث متأخر، الأرقام قديمة' : `بيتحدث كل ${meta.refresh}`}</p>
+                <p className="stamp"><Icon name="refresh" /> {lateAll ? 'التحديث متأخر، الأرقام قديمة' : 'التحديث مش بمواعيد ثابتة'}</p>
             </div>
         </aside>
         <div className="main">
@@ -336,7 +336,7 @@ export function App() {
                         : <><SecHead title="نظرة عامة" hint="أرقام القناة، وأقرب اللي جاي" /><Overview /></>}
             </main>
             <footer className="foot">
-                الأرقام من يوتيوب، آخر قراءة {stamp ? stamp.short : meta.readAt}. الصفحة بتسحب الأرقام كل {meta.refresh} لما التحديث شغال، والوقت اللي فوق هو وقت القراءة الفعلي{lateAll ? '، وهو أقدم من 30 دقيقة' : ''}. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
+                الأرقام من يوتيوب، آخر قراءة {stamp ? stamp.short : meta.readAt}. الأرقام بتتحدث لما القراءة التلقائية تشتغل، ومفيش ميعاد مضمون، والوقت اللي فوق هو وقت القراءة الفعلي{lateAll ? '، وهو أقدم من 30 دقيقة' : ''}. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
             </footer>
         </div>
     </div>;
