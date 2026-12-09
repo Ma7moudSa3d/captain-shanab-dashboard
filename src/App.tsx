@@ -35,10 +35,15 @@ function buildNumbers(ch: ReturnType<typeof useChannel>): { rows: Num[]; stamp: 
     if (!live || !stamp) return { rows: fallbackNumbers, stamp: null, stale: false };
     const src = ch?.stale ? 'قراءة قديمة' : 'من يوتيوب';
     const subs = live.hidden_subscriber_count ? 'مخفي' : (live.subscribers ?? '—');
+    // يوتيوب ما بيديش إجمالي المشاهدات من غير API، فبنقول الرقم اللي إحنا شايفينه بصراحة
+    const totalViews = live.views;
+    const newest = ch?.videos?.[0];
+    const viewsLabel = totalViews != null ? 'مشاهدات' : 'مشاهدات أحدث فيديو';
+    const viewsValue = totalViews != null ? String(totalViews) : String(newest?.views ?? '—');
     return {
         rows: [
             { label: 'مشتركين يوتيوب', value: String(subs), note: `${src} · ${stamp.short}`, series: null },
-            { label: 'مشاهدات', value: String(live.views ?? '—'), note: `${src} · ${stamp.short}`, series: null },
+            { label: viewsLabel, value: viewsValue, note: `${src} · ${stamp.short}`, series: null },
             { label: 'فيديوهات منشورة', value: String(live.video_count ?? '—'), note: `${src} · ${stamp.short}`, series: null },
             { label: 'متابعين تيك توك', value: '—', note: 'مش متوصل بعد', series: null },
         ],
