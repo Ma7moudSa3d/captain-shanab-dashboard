@@ -19,3 +19,5 @@ npm run dev
 `YT_API_KEY` بيتحط في Settings → Secrets and variables → Actions، ومش بيتكتب في أي ملف في الريبو.
 
 _Deploy check: 2026-12-09T02:21Z_
+
+<!-- status deploy 14:13 -->
