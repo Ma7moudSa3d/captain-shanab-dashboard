@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-09T15:07:13.970Z",
+  "fetched_at": "2026-12-09T17:20:25.264Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-09T15:07:14.390Z",
+  "channel_read_at": "2026-12-09T17:20:25.758Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -13,17 +13,28 @@
     "subscribers": "1",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "2"
+    "video_count": "3"
   },
   "videos": [
+    {
+      "id": "4Y1jLA8C088",
+      "title": "أغلى صفقة في التاريخ.. و105 جون",
+      "published_at": "2026-12-09T16:00:03+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/4Y1jLA8C088/hqdefault.jpg",
+      "views": "211",
+      "likes": "2",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "w_Ks0UBslfs",
       "title": "أغلى صفقة في تاريخ برشلونة.. فين دلوقتي؟ | كوتينيو - انت فين يا نجم",
       "published_at": "2026-12-09T15:00:13+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/w_Ks0UBslfs/hqdefault.jpg",
-      "views": "0",
-      "likes": "0",
+      "views": "125",
+      "likes": "1",
       "comments": null,
       "privacy": "public"
     },
