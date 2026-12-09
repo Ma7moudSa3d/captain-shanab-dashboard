@@ -57,3 +57,21 @@ export function stampFrom(iso?: string): { time: string; date: string; short: st
   const date = dateFmt.format(d);
   return { time, date, short: `${time} · ${date}` };
 }
+
+export type StatusFile = {
+  updated_at?: string;
+  working_on?: { id: string; title: string; state: string; detail?: string; badge?: string }[];
+};
+
+export function useStatus(): StatusFile | null {
+  const [data, setData] = useState<StatusFile | null>(null);
+  useEffect(() => {
+    let live = true;
+    fetch('./data/status.json', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => { if (live) setData(j); })
+      .catch(() => {});
+    return () => { live = false; };
+  }, []);
+  return data;
+}

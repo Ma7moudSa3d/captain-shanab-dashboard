@@ -1,7 +1,7 @@
 import React from 'react';
 import { NavLink, useRoute } from './router';
 import { calendar, dailySeries, meta, numbers as fallbackNumbers, today, upcoming, videos, week, type Num, type PubVideo } from './publicData';
-import { stampFrom, useChannel } from './channel';
+import { stampFrom, useChannel, useStatus } from './channel';
 
 type SectionId = 'overview' | 'videos' | 'schedule';
 
@@ -92,6 +92,9 @@ function daysFrom(iso: string, today = new Date('2026-12-09T04:05:00+02:00')) {
 
 function Overview() {
     const ch = useChannel();
+    const status = useStatus();
+    const work = status?.working_on ?? [];
+    const workStamp = stampFrom(status?.updated_at);
     const { rows: numberRows, stale } = buildNumbers(ch);
     const rows: { key: string; day: string; title: string; sub: string; tone: 'live' | 'wait' }[] = [];
     for (let i = 0; i < 8 && rows.length < 5; i++) {
@@ -106,6 +109,23 @@ function Overview() {
     return <>
         <div className="kpi-grid">{numberRows.map((n) => <KpiCard key={n.label} n={n} />)}</div>
         {stale ? <p className="empty-line">آخر قراءة من يوتيوب فشلت، فالأرقام دي آخر قراءة سليمة ومش محدثة.</p> : null}
+
+        {work.length ? <div className="panel">
+            <div className="panel-head">
+                <h2>شغال دلوقتي</h2>
+                <span className="panel-sub">{workStamp ? `آخر تحديث ${workStamp.short}` : ''}</span>
+            </div>
+            <ul className="now-list">
+                {work.map((w) => <li key={w.id}>
+                    <i className={`dot dot-${w.state === 'in_progress' ? 'live' : 'idle'}`} />
+                    <div>
+                        <p className="now-title">{w.title}</p>
+                        {w.detail ? <p className="now-detail">{w.detail}</p> : null}
+                    </div>
+                    {w.badge ? <span className="chip chip-ghost">{w.badge}</span> : null}
+                </li>)}
+            </ul>
+        </div> : null}
 
         <div className="row-2">
             <div className="panel">

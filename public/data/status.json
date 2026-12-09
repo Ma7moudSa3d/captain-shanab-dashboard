@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-09T04:05:00+02:00",
+  "updated_at": "2026-12-09T10:09:00+02:00",
   "source": "instinct",
   "working_on": [
-    { "id": "trautmann", "title": "تراوتمان", "state": "scheduled", "detail": "الفيلم اتسلّم، والنشر السبت 26 ديسمبر 6 م.", "badge": "26 ديسمبر" },
-    { "id": "dembele", "title": "ديمبيليه", "state": "scheduled", "detail": "مجدول السبت 19 ديسمبر 6 م.", "badge": "19 ديسمبر" }
+    { "id": "where-are-you", "title": "سلسلة «انت فين يا نجم»", "state": "in_progress", "detail": "30 شورت اتعملوا، وبنوحّد شكل الافتتاحية في السلسلة كلها.", "badge": "شغال" },
+    { "id": "tiktok", "title": "حساب تيك توك وريلز بتوصّل للحلقات الكاملة", "state": "planned", "detail": "لسه ما بدأش.", "badge": "لسه" },
+    { "id": "stories", "title": "سلسلة القصص وثلاث شورتات لكل حلقة", "state": "planned", "detail": "لسه ما بدأت.", "badge": "لسه" }
   ],
   "schedule": [
     { "date": "2026-12-12", "title": "أدريانو", "kind": "video", "state": "scheduled" },
