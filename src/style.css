@@ -419,3 +419,5 @@ button { font-family: inherit; color: inherit; background: none; border: 0; curs
 .week-series { background: rgba(255, 255, 255, 0.05); color: var(--ink-2); }
 .vposter-note { position: absolute; inset-inline-end: 12px; bottom: 8px; font-size: 9.5px; color: var(--ink-3); }
 .cal-note { font-size: 10.5px; color: var(--ink-3); margin-top: 6px; }
+
+.notice-line { font-size: 13px; color: var(--ink-1, #eee); border: 1px solid var(--line, #2a2a2a); border-radius: 12px; padding: 10px 14px; }

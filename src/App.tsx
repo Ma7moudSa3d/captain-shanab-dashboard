@@ -111,6 +111,7 @@ function Overview() {
     }
     const next = rows.slice(0, 6);
     return <>
+        {status?.notice ? <p className="empty-line notice-line">{status.notice}</p> : null}
         <div className="kpi-grid">{numberRows.map((n) => <KpiCard key={n.label} n={n} />)}</div>
         {stale ? <p className="empty-line">الأرقام دي أقدم من 30 دقيقة، والتحديث التلقائي متأخر. دي آخر قراءة سليمة، مش رقم النهاردة.</p> : null}
 

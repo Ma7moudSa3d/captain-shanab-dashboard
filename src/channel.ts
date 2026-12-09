@@ -60,6 +60,7 @@ export function stampFrom(iso?: string): { time: string; date: string; short: st
 
 export type StatusFile = {
   updated_at?: string;
+  notice?: string;
   working_on?: { id: string; title: string; state: string; detail?: string; badge?: string }[];
 };
 
