@@ -46,7 +46,7 @@ export type PubVideo = {
 };
 
 export const videos: PubVideo[] = [
-    { title: 'قصة نيمار — من موجي داس كروزس لحد ماراكانا', kind: 'حلقة', duration: '12:47', date: 'الثلاثاء 8 ديسمبر · 6 م', day: '2026-12-08', status: 'منشور', href: 'https://www.youtube.com/watch?v=Wgy3Y0Gg8Wk', thumb: 'https://i.ytimg.com/vi/Wgy3Y0Gg8Wk/maxresdefault.jpg', note: 'أول فيديو على القناة. 46 مشاهدة لحد 4:04 ص.' },
+    { title: 'قصة نيمار — من موجي داس كروزس لحد ماراكانا', kind: 'حلقة', duration: '12:47', date: 'الثلاثاء 8 ديسمبر · 6 م', day: '2026-12-08', status: 'منشور', href: 'https://www.youtube.com/watch?v=Wgy3Y0Gg8Wk', thumb: 'https://i.ytimg.com/vi/Wgy3Y0Gg8Wk/maxresdefault.jpg', note: 'أول فيديو على القناة.' },
     { title: 'أغلى صفقة في التاريخ.. و105 جون', kind: 'شورت', duration: '0:13', date: 'الأربعاء 9 ديسمبر · 6 م', day: '2026-12-09', status: 'مجدول', note: 'من حلقة نيمار.' },
     { title: 'الدقيقة 88.. الضربة اللي كسرت ظهر نيمار', kind: 'شورت', duration: '0:27', date: 'الخميس 10 ديسمبر · 6 م', day: '2026-12-10', status: 'مجدول', note: 'من حلقة نيمار.' },
     { title: 'رجع سانتوس.. وأنقذهم من الهبوط', kind: 'شورت', duration: '0:31', date: 'الجمعة 11 ديسمبر · 6 م', day: '2026-12-11', status: 'مجدول', note: 'من حلقة نيمار.' },
