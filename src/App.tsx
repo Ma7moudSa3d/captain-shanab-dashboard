@@ -254,7 +254,7 @@ export function App() {
                 <><SecHead title="نظرة عامة" hint="آخر أرقام اتقرت" /><Overview /></>
             </main>
             <footer className="foot">
-                آخر قراءة من يوتيوب {stamp ? stamp.short : meta.readAt}. الأرقام دي مش متحدثة دلوقتي. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
+                آخر قراءة من يوتيوب {stamp ? stamp.short : meta.readAt}. الأرقام بتتحدث لما القراءة التلقائية تشتغل، ومفيش ميعاد مضمون. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
             </footer>
         </div>
     </div>;
