@@ -27,12 +27,14 @@ function Sparkline({ series }: { series: number[] | null }) {
     </svg>;
 }
 
+const PAUSED = true; // channel unstable: show every read as old until told otherwise
+
 function buildNumbers(ch: ReturnType<typeof useChannel>): { rows: Num[]; stamp: { time: string; date: string; short: string } | null; stale: boolean } {
     const stamp = stampFrom(ch?.fetched_at);
     const live = ch?.channel;
     if (!live || !stamp) return { rows: fallbackNumbers, stamp: null, stale: false };
     const ageMin = (Date.now() - new Date(ch?.fetched_at ?? 0).getTime()) / 60000;
-    const late = Boolean(ch?.stale) || !(ageMin <= 30);
+    const late = Boolean(ch?.stale) || !(ageMin <= 30) || PAUSED;
     const src = late ? 'قراءة قديمة' : 'من يوتيوب';
     const subs = live.hidden_subscriber_count ? 'مخفي' : (live.subscribers ?? '—');
     // يوتيوب ما بيديش إجمالي المشاهدات من غير API، فبنقول الرقم اللي إحنا شايفينه بصراحة
@@ -254,7 +256,7 @@ export function App() {
                 <><SecHead title="نظرة عامة" hint="آخر أرقام اتقرت" /><Overview /></>
             </main>
             <footer className="foot">
-                آخر قراءة من يوتيوب {stamp ? stamp.short : meta.readAt}. الأرقام بتتحدث لما القراءة التلقائية تشتغل، ومفيش ميعاد مضمون. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
+                آخر قراءة من يوتيوب {stamp ? stamp.short : meta.readAt}. الأرقام دي مش متحدثة دلوقتي. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
             </footer>
         </div>
     </div>;
