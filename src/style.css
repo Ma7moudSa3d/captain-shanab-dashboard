@@ -219,6 +219,7 @@ button { font-family: inherit; color: inherit; background: none; border: 0; curs
 .week-items { margin-top: auto; display: flex; flex-direction: column; gap: 3px; }
 .week-chip { font-size: 9.5px; padding: 2px 5px; border-radius: 5px; text-align: center; }
 .week-live { background: var(--lime-dim); color: var(--lime); }
+.week-ready { background: rgba(74, 222, 128, 0.12); color: #86efac; }
 .week-ask { background: rgba(239, 68, 68, 0.12); color: #ff9b9b; }
 
 /* Bars */

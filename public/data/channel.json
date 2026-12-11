@@ -1,19 +1,97 @@
 {
-  "fetched_at": "2026-12-10T08:01:06.911Z",
+  "fetched_at": "2026-12-11T17:19:45.907Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-10T00:53:41.173Z",
+  "channel_read_at": "2026-12-11T17:19:46.729Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
     "handle": "@captain.shanab",
     "description": "",
-    "avatar": "https://yt3.googleusercontent.com/npV6TNuNB2_h0WQ6KWC0QBHiZH0pIxycwZXiFUR9usTEKLfoNf72l__SJY_BR0XKvpq752NlsA=s900-c-k-c0x00ffffff-no-rj",
+    "avatar": "https://yt3.googleusercontent.com/FxiTzDwBdT7MrnUkrYrJi67K34VDk2Kg26wRIxP3LdmxA_ZIRcSof13VufBnHOhWCVLuaoIuMg=s900-c-k-c0x00ffffff-no-rj",
     "banner": null,
-    "subscribers": "1",
+    "subscribers": "4",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "3"
+    "video_count": "7"
   },
-  "videos": []
+  "videos": [
+    {
+      "id": "Ebj3_2r0NuY",
+      "title": "رجع سانتوس.. وأنقذهم من الهبوط",
+      "published_at": "2026-12-11T16:00:05+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/Ebj3_2r0NuY/hqdefault.jpg",
+      "views": "219",
+      "likes": "3",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
+      "id": "RszLg3Ubq6Y",
+      "title": "كان أحسن لاعب في إنجلترا.. فين دلوقتي؟ | أليكسيس سانشيز - انت فين يا نجم",
+      "published_at": "2026-12-11T15:00:03+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/RszLg3Ubq6Y/hqdefault.jpg",
+      "views": "4",
+      "likes": "1",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
+      "id": "QaWX_tiSp1o",
+      "title": "الدقيقة 88.. الضربة اللي كسرت ظهر نيمار",
+      "published_at": "2026-12-10T16:00:02+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/QaWX_tiSp1o/hqdefault.jpg",
+      "views": "54",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
+      "id": "tFNvNNUD4h4",
+      "title": "قالوا عليه موهبة جيله.. فين دلوقتي؟ | بالوتيلي - انت فين يا نجم",
+      "published_at": "2026-12-10T15:00:18+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/tFNvNNUD4h4/hqdefault.jpg",
+      "views": "295",
+      "likes": "6",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
+      "id": "4Y1jLA8C088",
+      "title": "أغلى صفقة في التاريخ.. و105 جون",
+      "published_at": "2026-12-09T16:00:03+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/4Y1jLA8C088/hqdefault.jpg",
+      "views": "406",
+      "likes": "2",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
+      "id": "w_Ks0UBslfs",
+      "title": "أغلى صفقة في تاريخ برشلونة.. فين دلوقتي؟ | كوتينيو - انت فين يا نجم",
+      "published_at": "2026-12-09T15:00:13+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/w_Ks0UBslfs/hqdefault.jpg",
+      "views": "852",
+      "likes": "13",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
+      "id": "Wgy3Y0Gg8Wk",
+      "title": "كابتن شنب · قصة نيمار — من موجي داس كروزس لحد ماراكانا",
+      "published_at": "2026-12-08T16:00:22+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/Wgy3Y0Gg8Wk/hqdefault.jpg",
+      "views": "97",
+      "likes": "1",
+      "comments": null,
+      "privacy": "public"
+    }
+  ]
 }

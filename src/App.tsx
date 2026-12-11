@@ -7,6 +7,8 @@ type SectionId = 'overview' | 'videos' | 'schedule';
 
 const SECTIONS: { id: SectionId; label: string; icon: string }[] = [
     { id: 'overview', label: 'نظرة عامة', icon: 'grid' },
+    { id: 'videos', label: 'الفيديوهات', icon: 'play' },
+    { id: 'schedule', label: 'الجدول', icon: 'calendar' },
 ];
 
 function Icon({ name }: { name: string }) {
@@ -27,14 +29,12 @@ function Sparkline({ series }: { series: number[] | null }) {
     </svg>;
 }
 
-const PAUSED = true; // channel unstable: show every read as old until told otherwise
-
 function buildNumbers(ch: ReturnType<typeof useChannel>): { rows: Num[]; stamp: { time: string; date: string; short: string } | null; stale: boolean } {
     const stamp = stampFrom(ch?.fetched_at);
     const live = ch?.channel;
     if (!live || !stamp) return { rows: fallbackNumbers, stamp: null, stale: false };
     const ageMin = (Date.now() - new Date(ch?.fetched_at ?? 0).getTime()) / 60000;
-    const late = Boolean(ch?.stale) || !(ageMin <= 30) || PAUSED;
+    const late = Boolean(ch?.stale) || !(ageMin <= 30);
     const src = late ? 'قراءة قديمة' : 'من يوتيوب';
     const subs = live.hidden_subscriber_count ? 'مخفي' : (live.subscribers ?? '—');
     // يوتيوب ما بيديش إجمالي المشاهدات من غير API، فبنقول الرقم اللي إحنا شايفينه بصراحة
@@ -72,7 +72,7 @@ function SecHead({ title, hint }: { title: string; hint: string }) {
     </div>;
 }
 
-const seriesTag = (d: number) => (d === 9 ? '' : d >= 10 && d <= 13 ? ' · مجدول' : ' · مخطط');
+const seriesTag = (d: number) => (d <= dailySeries.publishedThrough ? '' : ' · مخطط');
 
 const AR_DAYS = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
 const AR_MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
@@ -82,15 +82,19 @@ function dayLabel(iso: string) {
     return `${AR_DAYS[d.getDay()]} ${d.getDate()} ${AR_MONTHS[d.getMonth()]}`;
 }
 
+function todayIso() {
+    return new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+}
+
 function isoFromOffset(offset: number) {
-    const base = new Date(`${today}T12:00:00+02:00`);
+    const base = new Date(`${todayIso()}T12:00:00+02:00`);
     base.setDate(base.getDate() + offset);
     return `${base.getFullYear()}-${String(base.getMonth() + 1).padStart(2, '0')}-${String(base.getDate()).padStart(2, '0')}`;
 }
 
-function daysFrom(iso: string, today = new Date('2026-12-09T04:05:00+02:00')) {
+function daysFrom(iso: string) {
     const a = new Date(`${iso}T00:00:00+02:00`).getTime();
-    const b = new Date(`${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}T00:00:00+02:00`).getTime();
+    const b = new Date(`${todayIso()}T00:00:00+02:00`).getTime();
     return Math.round((a - b) / 86400000);
 }
 
@@ -104,7 +108,8 @@ function Overview() {
     for (let i = 0; i < 8 && rows.length < 5; i++) {
         const iso = isoFromOffset(i);
         const dated = upcoming.filter((u) => u.day === iso);
-        if (i === 0 || dated.length) {
+        const seriesLive = Number(iso.slice(8)) > dailySeries.publishedThrough;
+        if (seriesLive) {
             rows.push({ key: `${iso}-series`, day: iso, title: dailySeries.name, sub: `${dailySeries.time} · سلسلة يومية${seriesTag(Number(iso.slice(8)))}`, tone: i === 0 ? 'live' : 'wait' });
         }
         dated.forEach((u) => rows.push({ key: `${iso}-${u.title}`, day: iso, title: u.title, sub: `6 م · ${u.label}`, tone: 'wait' }));
@@ -132,6 +137,86 @@ function Overview() {
             </ul>
         </div> : null}
 
+        <div className="row-2">
+            <div className="panel">
+                <div className="panel-head">
+                    <h2>أقرب اللي جاي</h2>
+                    <span className="panel-sub">سلسلة كل يوم 5 م · حلقات 6 م</span>
+                </div>
+                <ul className="now-list">
+                    {next.map((u) => {
+                        const d = daysFrom(u.day);
+                        return <li key={u.key}>
+                            <i className={`dot dot-${u.tone}`} />
+                            <div>
+                                <p className="now-title">{u.title}</p>
+                                <p className="now-detail">{dayLabel(u.day)} · {u.sub}</p>
+                            </div>
+                            <span className="chip chip-ghost">{d === 0 ? 'النهاردة' : d === 1 ? 'بكرة' : `بعد ${d} يوم`}</span>
+                        </li>;
+                    })}
+                </ul>
+            </div>
+
+            <div className="panel">
+                <div className="panel-head">
+                    <h2>القناة</h2>
+                    <span className="panel-sub">{meta.cadence}</span>
+                </div>
+                <ul className="now-list">
+                    <li>
+                        <i className="dot dot-live" />
+                        <div>
+                            <p className="now-title">سلسلة «{dailySeries.name}»</p>
+                            <p className="now-detail">{dailySeries.note} نزل منها 3 حلقات: كوتينيو 9 ديسمبر، بالوتيلي 10، سانشيز 11. اللي جاي مخطط لحد ما يتنشر.</p>
+                        </div>
+                        <span className="chip chip-ghost">{dailySeries.cadence} 5 م</span>
+                    </li>
+                    <li>
+                        <i className="dot dot-live" />
+                        <div>
+                            <p className="now-title">سلسلة «هو فيه توقف دولي هنا ولا ايه؟»</p>
+                            <p className="now-detail">حلقات السبت 6 م: أدريانو 12 ديسمبر، وديمبيليه 19، وتراوتمان 26.</p>
+                        </div>
+                        <span className="chip chip-ghost">حلقة</span>
+                    </li>
+                    <li>
+                        <i className="dot dot-idle" />
+                        <div>
+                            <p className="now-title">تيك توك</p>
+                            <p className="now-detail">الحساب موجود، والأرقام لسه مش متوصلة بالصفحة.</p>
+                        </div>
+                        <span className="chip chip-ghost">مش متوصل</span>
+                    </li>
+                    <li>
+                        <i className="dot dot-wait" />
+                        <div>
+                            <p className="now-title">الأرقام بتتقرا من يوتيوب</p>
+                            <p className="now-detail">آخر قراءة {stampFrom(ch?.fetched_at)?.short ?? 'مش متاحة'}.</p>
+                        </div>
+                        <span className="chip chip-ghost">آخر قراءة</span>
+                    </li>
+                </ul>
+                <p className="panel-foot">الصفحة دي بتتحدث لوحدها من يوتيوب، ومش بتعرض أي رقم مش مقروء من مصدره.</p>
+            </div>
+        </div>
+
+        <div className="panel">
+            <div className="panel-head">
+                <h2>الأسبوع الجاري</h2>
+                <span className="panel-sub">8 — 14 ديسمبر</span>
+            </div>
+            <div className="week">
+                {week.map((d) => <div className={`week-day has`} key={d.date}>
+                    <span className="week-name">{d.day}</span>
+                    <span className="week-date">{d.date}</span>
+                    <div className="week-items">
+                        {Number(d.date) > dailySeries.publishedThrough ? <span className="week-chip week-series">{`يومي 5 م${seriesTag(Number(d.date))}`}</span> : null}
+                        {d.items.map((it) => <span key={it.label} className={`week-chip week-${it.tone}`}>{it.label}</span>)}
+                    </div>
+                </div>)}
+            </div>
+        </div>
     </>;
 }
 
@@ -149,12 +234,12 @@ function Videos() {
             {videos.map((v) => <article className={`vcard vcard-${CARD_TONE[v.status]}`} key={v.title}>
                 <div className={`vposter${v.kind === 'شورت' ? ' vposter-short' : ''}${v.thumb ? ' vposter-has-img' : ''}`}>
                     {v.thumb ? <img className="vposter-img" src={v.thumb} alt="" loading="lazy" /> : null}
-                    <span className="vdur">{v.duration}</span>
+                    {v.duration !== '—' ? <span className="vdur">{v.duration}</span> : null}
                     <span className="vkind">{v.kind}</span>
                     {v.href ? <span className="vplay"><Icon name="play" /></span> : null}
                     {v.thumb ? null : <>
                         <span className="vposter-date"><b>{posterDate(v.day).day}</b>{posterDate(v.day).month}</span>
-                        <span className="vposter-note">الثمنيل بعد النشر</span>
+                        <span className="vposter-note">الثمبنيل بعد النشر</span>
                     </>}
                 </div>
                 <div className="vbody">
@@ -178,6 +263,8 @@ function Videos() {
 const WEEK_NAMES = ['السبت', 'الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة'];
 
 function Schedule() {
+    const now = todayIso();
+    const todayDay = now.startsWith('2026-12') ? Number(now.slice(8)) : -1;
     const firstIndex = 3; // 1 December 2026 is a Tuesday, and the week starts on Saturday
     const cells: (number | null)[] = [
         ...Array.from({ length: firstIndex }, () => null),
@@ -193,9 +280,9 @@ function Schedule() {
             <div className="cal">
                 <div className="cal-head">{WEEK_NAMES.map((w) => <span key={w}>{w}</span>)}</div>
                 <div className="cal-grid">
-                    {cells.map((day, i) => <div className={`cal-cell${day === 9 ? ' cal-today' : ''}${day && (calendar[day] || day >= dailySeries.from) ? ' cal-has' : ''}`} key={i}>
+                    {cells.map((day, i) => <div className={`cal-cell${day === todayDay ? ' cal-today' : ''}${day && (calendar[day] || day > dailySeries.publishedThrough) ? ' cal-has' : ''}`} key={i}>
                         {day ? <span className="cal-day">{day}</span> : null}
-                        {day && day >= dailySeries.from
+                        {day && day > dailySeries.publishedThrough
                             ? <span className="cal-entry cal-series">{`يومي 5 م${seriesTag(day)}`}</span>
                             : null}
                         {day && calendar[day]
@@ -209,7 +296,7 @@ function Schedule() {
                 <span><i className="dot dot-live" />جاي</span>
                 <span><i className="dot dot-idle" />سلسلة يومية 5 م</span>
             </div>
-            <p className="cal-note">الحلقة 01 نزلت 9 ديسمبر الساعة 5 م. من 10 لـ13 ديسمبر مجدول، ومن 14 ديسمبر مخطط لحد ما يتأكد على يوتيوب.</p>
+            <p className="cal-note">السلسلة اليومية نزلت 9 و10 و11 ديسمبر الساعة 5 م. أي حلقة جاية منها مخطط لحد ما تتنشر على يوتيوب. حلقات السبت والتلات 6 م مجدولة لحد 26 ديسمبر.</p>
         </div>
         <p className="page-foot">الجدول ده خطة، وبيتظبط لما ميعاد يتأكد. مش وعد بنشر في اللحظة دي بالظبط.</p>
     </>;
@@ -250,13 +337,16 @@ export function App() {
                 </div>
                 <div className="topbar-right">
                     <span className="top-chip"><b>{numberRows[0].value}</b> مشترك</span>
+                    <span className="top-chip top-chip-quiet">{meta.cadence}</span>
                 </div>
             </header>
             <main className="content">
-                <><SecHead title="نظرة عامة" hint="آخر أرقام اتقرت" /><Overview /></>
+                {route === '/videos' ? <><SecHead title="الفيديوهات" hint="اللي منشور واللي جاي، بالتواريخ" /><Videos /></>
+                    : route === '/schedule' ? <><SecHead title="الجدول" hint="ديسمبر 2026 · سبت وتلات 6 م" /><Schedule /></>
+                        : <><SecHead title="نظرة عامة" hint="أرقام القناة، وأقرب اللي جاي" /><Overview /></>}
             </main>
             <footer className="foot">
-                آخر قراءة من يوتيوب {stamp ? stamp.short : meta.readAt}. الأرقام دي مش متحدثة دلوقتي. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
+                الأرقام من يوتيوب، آخر قراءة {stamp ? stamp.short : meta.readAt}. الأرقام بتتحدث لما القراءة التلقائية تشتغل، ومفيش ميعاد مضمون، والوقت اللي فوق هو وقت القراءة الفعلي{lateAll ? '، وهو أقدم من 30 دقيقة' : ''}. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
             </footer>
         </div>
     </div>;
