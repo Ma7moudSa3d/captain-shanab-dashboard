@@ -58,6 +58,34 @@ export function stampFrom(iso?: string): { time: string; date: string; short: st
   return { time, date, short: `${time} · ${date}` };
 }
 
+export type TikTokFile = {
+  fetched_at?: string;
+  stale?: boolean;
+  last_error?: string;
+  source?: string;
+  profile?: { handle?: string; nickname?: string; url?: string; avatar?: string | null };
+  stats?: { followers?: string | null; likes?: string | null; videos?: string | null };
+};
+
+let ttCache: TikTokFile | null = null;
+let ttInflight: Promise<TikTokFile | null> | null = null;
+
+function loadTikTok(): Promise<TikTokFile | null> {
+  if (ttCache) return Promise.resolve(ttCache);
+  if (ttInflight) return ttInflight;
+  ttInflight = fetch('./data/tiktok.json', { cache: 'no-store' })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((json) => { ttCache = json; return json; })
+    .catch(() => null);
+  return ttInflight;
+}
+
+export function useTikTok(): TikTokFile | null {
+  const [data, setData] = useState<TikTokFile | null>(ttCache);
+  useEffect(() => { let live = true; loadTikTok().then((d) => { if (live) setData(d); }); return () => { live = false; }; }, []);
+  return data;
+}
+
 export type StatusFile = {
   updated_at?: string;
   notice?: string;

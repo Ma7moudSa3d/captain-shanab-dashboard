@@ -422,3 +422,14 @@ button { font-family: inherit; color: inherit; background: none; border: 0; curs
 .cal-note { font-size: 10.5px; color: var(--ink-3); margin-top: 6px; }
 
 .notice-line { font-size: 13px; color: var(--ink-1, #eee); border: 1px solid var(--line, #2a2a2a); border-radius: 12px; padding: 10px 14px; }
+
+/* TikTok panel: its own source, never mixed with the YouTube cards */
+.tt-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tt-stat {
+    border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+    display: flex; flex-direction: column; gap: 3px; min-width: 0;
+    background: rgba(255, 255, 255, 0.015);
+}
+.tt-label { font-size: 10.5px; color: var(--ink-3); }
+.tt-stat b { font-size: 22px; font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; }
+.tt-note { font-size: 9.5px; color: var(--ink-3); }

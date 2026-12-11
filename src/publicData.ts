@@ -7,6 +7,7 @@ export const meta = {
     tagline: 'قصص كورة متحركة',
     youtube: 'https://www.youtube.com/@captain.shanab',
     tiktok: 'https://www.tiktok.com/@captain.shanab',
+    tiktokHandle: '@captain.shanab',
     cadence: 'سلسلة يومية 5 م · حلقات سبت وتلات 6 م',
     readAt: '7:19 م · الجمعة 11 ديسمبر 2026',
     readShort: '7:19 م · 11 ديسمبر',

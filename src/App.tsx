@@ -1,7 +1,7 @@
 import React from 'react';
 import { NavLink, useRoute } from './router';
 import { calendar, dailySeries, meta, numbers as fallbackNumbers, today, upcoming, videos, week, type Num, type PubVideo } from './publicData';
-import { stampFrom, useChannel, useStatus } from './channel';
+import { stampFrom, useChannel, useStatus, useTikTok } from './channel';
 
 type SectionId = 'overview' | 'videos' | 'schedule';
 
@@ -29,7 +29,15 @@ function Sparkline({ series }: { series: number[] | null }) {
     </svg>;
 }
 
-function buildNumbers(ch: ReturnType<typeof useChannel>): { rows: Num[]; stamp: { time: string; date: string; short: string } | null; stale: boolean } {
+function tiktokRead(tt: ReturnType<typeof useTikTok>) {
+    const stamp = stampFrom(tt?.fetched_at);
+    const ageMin = tt?.fetched_at ? (Date.now() - new Date(tt.fetched_at).getTime()) / 60000 : null;
+    const late = Boolean(tt?.stale) || (ageMin != null && !(ageMin <= 30));
+    const src = !stamp ? 'مفيش قراءة' : late ? 'قراءة قديمة' : 'من تيك توك';
+    return { stamp, late, src, note: stamp ? `${src} · ${stamp.short}` : src };
+}
+
+function buildNumbers(ch: ReturnType<typeof useChannel>, tt: ReturnType<typeof useTikTok>): { rows: Num[]; stamp: { time: string; date: string; short: string } | null; stale: boolean } {
     const stamp = stampFrom(ch?.fetched_at);
     const live = ch?.channel;
     if (!live || !stamp) return { rows: fallbackNumbers, stamp: null, stale: false };
@@ -47,7 +55,7 @@ function buildNumbers(ch: ReturnType<typeof useChannel>): { rows: Num[]; stamp: 
             { label: 'مشتركين يوتيوب', value: String(subs), note: `${src} · ${stamp.short}`, series: null },
             { label: viewsLabel, value: viewsValue, note: `${src} · ${stamp.short}`, series: null },
             { label: 'فيديوهات منشورة', value: String(live.video_count ?? '—'), note: `${src} · ${stamp.short}`, series: null },
-            { label: 'متابعين تيك توك', value: '—', note: 'مش متوصل بعد', series: null },
+            { label: 'متابعين تيك توك', value: tt?.stats?.followers ?? '—', note: tt?.stats?.followers != null ? tiktokRead(tt).note : 'مش مقروء', series: null },
         ],
         stamp,
         stale: late,
@@ -98,12 +106,44 @@ function daysFrom(iso: string) {
     return Math.round((a - b) / 86400000);
 }
 
+function TikTokPanel({ tt }: { tt: ReturnType<typeof useTikTok> }) {
+    const read = tiktokRead(tt);
+    const handle = tt?.profile?.handle ?? meta.tiktokHandle;
+    const href = tt?.profile?.url ?? meta.tiktok;
+    const cells: { label: string; value?: string | null }[] = [
+        { label: 'متابعين', value: tt?.stats?.followers },
+        { label: 'لايكات', value: tt?.stats?.likes },
+        { label: 'فيديوهات', value: tt?.stats?.videos },
+    ];
+    return <div className="panel">
+        <div className="panel-head">
+            <h2>تيك توك</h2>
+            <span className="panel-sub">حساب تاني · الأرقام دي من تيك توك، مش من يوتيوب</span>
+        </div>
+        <div className="tt-grid">
+            {cells.map((c) => {
+                const has = c.value != null && c.value !== '';
+                return <div className="tt-stat" key={c.label}>
+                    <span className="tt-label">{c.label}</span>
+                    <b>{has ? c.value : '—'}</b>
+                    <span className="tt-note">{has ? read.note : 'مش مقروء'}</span>
+                </div>;
+            })}
+        </div>
+        <div className="vlinks">
+            <a className="vlink" href={href} target="_blank" rel="noreferrer">{handle} على تيك توك <Icon name="external" /></a>
+        </div>
+        <p className="panel-foot">دي أرقام البروفايل العامة بس: متابعين ولايكات وعدد الفيديوهات. مفيش تحليلات مشاهدة ولا أرقام لكل فيديو، والقراءة بتتم لما الصفحة تتحدث.</p>
+    </div>;
+}
+
 function Overview() {
     const ch = useChannel();
+    const tt = useTikTok();
     const status = useStatus();
     const work = status?.working_on ?? [];
     const workStamp = stampFrom(status?.updated_at);
-    const { rows: numberRows, stale } = buildNumbers(ch);
+    const { rows: numberRows, stale } = buildNumbers(ch, tt);
     const rows: { key: string; day: string; title: string; sub: string; tone: 'live' | 'wait' }[] = [];
     for (let i = 0; i < 8 && rows.length < 5; i++) {
         const iso = isoFromOffset(i);
@@ -181,17 +221,17 @@ function Overview() {
                         <span className="chip chip-ghost">حلقة</span>
                     </li>
                     <li>
-                        <i className="dot dot-idle" />
+                        <i className="dot dot-live" />
                         <div>
                             <p className="now-title">تيك توك</p>
-                            <p className="now-detail">الحساب موجود، والأرقام لسه مش متوصلة بالصفحة.</p>
+                            <p className="now-detail">الحساب متوصل، والأرقام بتتقرا من البروفايل العام. ليها قراءة لوحدها تحت.</p>
                         </div>
-                        <span className="chip chip-ghost">مش متوصل</span>
+                        <span className="chip chip-ghost">متوصل</span>
                     </li>
                     <li>
                         <i className="dot dot-wait" />
                         <div>
-                            <p className="now-title">الأرقام بتتقرا من يوتيوب</p>
+                            <p className="now-title">أرقام يوتيوب</p>
                             <p className="now-detail">آخر قراءة {stampFrom(ch?.fetched_at)?.short ?? 'مش متاحة'}.</p>
                         </div>
                         <span className="chip chip-ghost">آخر قراءة</span>
@@ -217,6 +257,8 @@ function Overview() {
                 </div>)}
             </div>
         </div>
+
+        <TikTokPanel tt={tt} />
     </>;
 }
 
@@ -305,7 +347,8 @@ function Schedule() {
 export function App() {
     const route = useRoute();
     const ch = useChannel();
-    const { rows: numberRows, stamp, stale: lateAll } = buildNumbers(ch);
+    const tt = useTikTok();
+    const { rows: numberRows, stamp, stale: lateAll } = buildNumbers(ch, tt);
     const lastUpdate = stamp ? stamp.short : meta.readShort;
     return <div className="app" dir="rtl" lang="ar">
         <aside className="side">
@@ -346,7 +389,7 @@ export function App() {
                         : <><SecHead title="نظرة عامة" hint="أرقام القناة، وأقرب اللي جاي" /><Overview /></>}
             </main>
             <footer className="foot">
-                الأرقام من يوتيوب، آخر قراءة {stamp ? stamp.short : meta.readAt}. الأرقام بتتحدث لما القراءة التلقائية تشتغل، ومفيش ميعاد مضمون، والوقت اللي فوق هو وقت القراءة الفعلي{lateAll ? '، وهو أقدم من 30 دقيقة' : ''}. تيك توك لسه مش متوصل، فمفيش أرقام منه هنا.
+                الأرقام من يوتيوب، آخر قراءة {stamp ? stamp.short : meta.readAt}. الأرقام بتتحدث لما القراءة التلقائية تشتغل، ومفيش ميعاد مضمون، والوقت اللي فوق هو وقت القراءة الفعلي{lateAll ? '، وهو أقدم من 30 دقيقة' : ''}. أرقام تيك توك بتتقرا من البروفايل العام هناك، وكل رقم مكتوب جنبه مصدره ووقت قراءته.
             </footer>
         </div>
     </div>;

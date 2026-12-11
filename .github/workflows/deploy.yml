@@ -29,12 +29,14 @@ jobs:
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
         run: node scripts/fetch-youtube.mjs
+      - name: Refresh TikTok numbers
+        run: node scripts/fetch-tiktok.mjs
       - name: Commit the fresh numbers
         run: |
-          if [ -f public/data/channel.json ] && ! git diff --quiet -- public/data/channel.json; then
+          if ! git diff --quiet -- public/data/channel.json public/data/tiktok.json; then
             git config user.name "instinct-bot"
             git config user.email "actions@users.noreply.github.com"
-            git add -- public/data/channel.json
+            git add -- public/data/channel.json public/data/tiktok.json
             git commit -m "data: refresh channel numbers"
             git push
           fi
