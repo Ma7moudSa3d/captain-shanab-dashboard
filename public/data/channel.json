@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-11T17:26:33.529Z",
+  "fetched_at": "2026-12-12T08:56:54.743Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-11T17:26:33.954Z",
+  "channel_read_at": "2026-12-12T08:56:55.254Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -10,7 +10,7 @@
     "description": "",
     "avatar": "https://yt3.googleusercontent.com/FxiTzDwBdT7MrnUkrYrJi67K34VDk2Kg26wRIxP3LdmxA_ZIRcSof13VufBnHOhWCVLuaoIuMg=s900-c-k-c0x00ffffff-no-rj",
     "banner": null,
-    "subscribers": "4",
+    "subscribers": "5",
     "hidden_subscriber_count": false,
     "views": null,
     "video_count": "7"
@@ -22,8 +22,8 @@
       "published_at": "2026-12-11T16:00:05+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/Ebj3_2r0NuY/hqdefault.jpg",
-      "views": "238",
-      "likes": "3",
+      "views": "1056",
+      "likes": "13",
       "comments": null,
       "privacy": "public"
     },
@@ -33,7 +33,7 @@
       "published_at": "2026-12-11T15:00:03+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/RszLg3Ubq6Y/hqdefault.jpg",
-      "views": "4",
+      "views": "59",
       "likes": "1",
       "comments": null,
       "privacy": "public"
@@ -55,7 +55,7 @@
       "published_at": "2026-12-10T15:00:18+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/tFNvNNUD4h4/hqdefault.jpg",
-      "views": "295",
+      "views": "347",
       "likes": "6",
       "comments": null,
       "privacy": "public"
@@ -77,7 +77,7 @@
       "published_at": "2026-12-09T15:00:13+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/w_Ks0UBslfs/hqdefault.jpg",
-      "views": "852",
+      "views": "860",
       "likes": "13",
       "comments": null,
       "privacy": "public"
@@ -88,7 +88,7 @@
       "published_at": "2026-12-08T16:00:22+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/Wgy3Y0Gg8Wk/hqdefault.jpg",
-      "views": "97",
+      "views": "135",
       "likes": "1",
       "comments": null,
       "privacy": "public"
