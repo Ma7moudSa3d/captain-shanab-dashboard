@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-14T22:59:31.272Z",
+  "fetched_at": "2026-12-15T16:43:25.361Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-14T22:59:31.953Z",
+  "channel_read_at": "2026-12-15T16:43:26.085Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -13,16 +13,49 @@
     "subscribers": "6",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "13"
+    "video_count": "16"
   },
   "videos": [
+    {
+      "id": "rX1MmcA6tOQ",
+      "title": "كابتن شنب · قصة لويس إنريكي — من خيغون للقمة والعودة",
+      "published_at": "2026-12-15T16:00:15+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/rX1MmcA6tOQ/hqdefault.jpg",
+      "views": "5",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
+      "id": "pTFYIkvEXEY",
+      "title": "كان بيفرح في كل هدف.. فين دلوقتي؟ | لينغارد - انت فين يا نجم",
+      "published_at": "2026-12-15T15:00:36+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/pTFYIkvEXEY/hqdefault.jpg",
+      "views": "4",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
+      "id": "vm3pnKAZXXE",
+      "title": "تليفون واحد كسّر أقوى مهاجم في العالم",
+      "published_at": "2026-12-15T10:00:10+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/vm3pnKAZXXE/hqdefault.jpg",
+      "views": "128",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "0-0vX-f3WmM",
       "title": "سيدورف قاله سيبه للولد.. وأدريانو ضربها في البرنابيو",
       "published_at": "2026-12-14T16:00:14+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/0-0vX-f3WmM/hqdefault.jpg",
-      "views": "69",
+      "views": "72",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -33,7 +66,7 @@
       "published_at": "2026-12-14T15:00:38+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/7bbhbUX1rYM/hqdefault.jpg",
-      "views": "164",
+      "views": "221",
       "likes": "1",
       "comments": null,
       "privacy": "public"
@@ -55,7 +88,7 @@
       "published_at": "2026-12-13T15:00:31+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/VtLsdrjWL7k/hqdefault.jpg",
-      "views": "209",
+      "views": "263",
       "likes": "2",
       "comments": null,
       "privacy": "public"
@@ -121,7 +154,7 @@
       "published_at": "2026-12-10T15:00:18+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/tFNvNNUD4h4/hqdefault.jpg",
-      "views": "372",
+      "views": "373",
       "likes": "6",
       "comments": null,
       "privacy": "public"
@@ -145,17 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/w_Ks0UBslfs/hqdefault.jpg",
       "views": "862",
       "likes": "13",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "Wgy3Y0Gg8Wk",
-      "title": "كابتن شنب · قصة نيمار — من موجي داس كروزس لحد ماراكانا",
-      "published_at": "2026-12-08T16:00:22+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/Wgy3Y0Gg8Wk/hqdefault.jpg",
-      "views": "135",
-      "likes": "1",
       "comments": null,
       "privacy": "public"
     }
