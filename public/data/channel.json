@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-17T13:46:40.614Z",
+  "fetched_at": "2026-12-17T18:42:21.878Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-17T13:46:40.978Z",
+  "channel_read_at": "2026-12-17T18:42:22.366Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -17,13 +17,24 @@
   },
   "videos": [
     {
+      "id": "vUp-R-DZ4JU",
+      "title": "«صاحب أشهر ركنيات في أوروبا».. فين دلوقتي؟ | زياش - انت فين يا نجم",
+      "published_at": "2026-12-17T15:00:16+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/vUp-R-DZ4JU/hqdefault.jpg",
+      "views": "161",
+      "likes": "1",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
       "id": "zJUD_Emw5aA",
       "title": "أغلى مراهق في تاريخ الكورة.. فين دلوقتي؟ | جواو فيليكس - انت فين يا نجم",
       "published_at": "2026-12-16T15:00:23+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/zJUD_Emw5aA/hqdefault.jpg",
-      "views": "692",
-      "likes": "8",
+      "views": "759",
+      "likes": "9",
       "comments": null,
       "privacy": "public"
     },
@@ -167,17 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/tFNvNNUD4h4/hqdefault.jpg",
       "views": "373",
       "likes": "6",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "4Y1jLA8C088",
-      "title": "أغلى صفقة في التاريخ.. و105 جون",
-      "published_at": "2026-12-09T16:00:03+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/4Y1jLA8C088/hqdefault.jpg",
-      "views": "408",
-      "likes": "2",
       "comments": null,
       "privacy": "public"
     }
