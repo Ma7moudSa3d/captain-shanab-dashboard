@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-18T14:21:15.543Z",
+  "fetched_at": "2026-12-18T19:07:47.487Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-18T14:21:16.086Z",
+  "channel_read_at": "2026-12-18T19:07:47.931Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -16,6 +16,17 @@
     "video_count": "18"
   },
   "videos": [
+    {
+      "id": "q0UWDxYYYMM",
+      "title": "«برشلونة خده في آخر لحظة».. فين دلوقتي؟ | مالكوم - انت فين يا نجم",
+      "published_at": "2026-12-18T15:00:07+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/q0UWDxYYYMM/hqdefault.jpg",
+      "views": "198",
+      "likes": "2",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "vUp-R-DZ4JU",
       "title": "«صاحب أشهر ركنيات في أوروبا».. فين دلوقتي؟ | زياش - انت فين يا نجم",
@@ -33,7 +44,7 @@
       "published_at": "2026-12-16T15:00:23+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/zJUD_Emw5aA/hqdefault.jpg",
-      "views": "818",
+      "views": "837",
       "likes": "10",
       "comments": null,
       "privacy": "public"
@@ -167,17 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/QaWX_tiSp1o/hqdefault.jpg",
       "views": "58",
       "likes": "0",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "tFNvNNUD4h4",
-      "title": "قالوا عليه موهبة جيله.. فين دلوقتي؟ | بالوتيلي - انت فين يا نجم",
-      "published_at": "2026-12-10T15:00:18+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/tFNvNNUD4h4/hqdefault.jpg",
-      "views": "373",
-      "likes": "6",
       "comments": null,
       "privacy": "public"
     }
