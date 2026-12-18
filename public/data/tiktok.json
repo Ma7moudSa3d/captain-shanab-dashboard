@@ -1,6 +1,6 @@
 {
   "fetched_at": "2026-12-17T22:36:02.553Z",
-  "stale": false,
+  "stale": true,
   "source": "tiktok-profile",
   "profile": {
     "handle": "@captain.shanab",
@@ -12,5 +12,6 @@
     "followers": "0",
     "likes": "5",
     "videos": "11"
-  }
+  },
+  "last_error": "no profile data in the page"
 }
