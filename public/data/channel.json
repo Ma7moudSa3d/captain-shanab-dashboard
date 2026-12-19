@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-19T13:39:13.680Z",
+  "fetched_at": "2026-12-19T17:56:59.627Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-19T13:39:14.132Z",
+  "channel_read_at": "2026-12-19T17:57:00.001Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -13,16 +13,38 @@
     "subscribers": "6",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "19"
+    "video_count": "21"
   },
   "videos": [
+    {
+      "id": "fGLP7ZJQT5Y",
+      "title": "كابتن شنب · قصة موسى ديمبيليه — ست شهور مفيش حد خد منه الكورة",
+      "published_at": "2026-12-19T16:00:07+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/fGLP7ZJQT5Y/hqdefault.jpg",
+      "views": "0",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
+      "id": "Bf9jRLrt0Qw",
+      "title": "«إنجلترا كلها كانت شايفاه نجمها الجاي».. فين دلوقتي؟ | ديللي آلي - انت فين يا نجم",
+      "published_at": "2026-12-19T15:00:15+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/Bf9jRLrt0Qw/hqdefault.jpg",
+      "views": "20",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "q0UWDxYYYMM",
       "title": "«برشلونة خده في آخر لحظة».. فين دلوقتي؟ | مالكوم - انت فين يا نجم",
       "published_at": "2026-12-18T15:00:07+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/q0UWDxYYYMM/hqdefault.jpg",
-      "views": "319",
+      "views": "356",
       "likes": "3",
       "comments": null,
       "privacy": "public"
@@ -33,7 +55,7 @@
       "published_at": "2026-12-17T15:00:16+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/vUp-R-DZ4JU/hqdefault.jpg",
-      "views": "216",
+      "views": "217",
       "likes": "2",
       "comments": null,
       "privacy": "public"
@@ -44,7 +66,7 @@
       "published_at": "2026-12-16T15:00:23+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/zJUD_Emw5aA/hqdefault.jpg",
-      "views": "837",
+      "views": "838",
       "likes": "10",
       "comments": null,
       "privacy": "public"
@@ -121,7 +143,7 @@
       "published_at": "2026-12-13T15:00:31+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/VtLsdrjWL7k/hqdefault.jpg",
-      "views": "268",
+      "views": "270",
       "likes": "2",
       "comments": null,
       "privacy": "public"
@@ -156,28 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Ebj3_2r0NuY/hqdefault.jpg",
       "views": "1182",
       "likes": "13",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "RszLg3Ubq6Y",
-      "title": "كان أحسن لاعب في إنجلترا.. فين دلوقتي؟ | أليكسيس سانشيز - انت فين يا نجم",
-      "published_at": "2026-12-11T15:00:03+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/RszLg3Ubq6Y/hqdefault.jpg",
-      "views": "120",
-      "likes": "3",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "QaWX_tiSp1o",
-      "title": "الدقيقة 88.. الضربة اللي كسرت ظهر نيمار",
-      "published_at": "2026-12-10T16:00:02+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/QaWX_tiSp1o/hqdefault.jpg",
-      "views": "58",
-      "likes": "0",
       "comments": null,
       "privacy": "public"
     }
