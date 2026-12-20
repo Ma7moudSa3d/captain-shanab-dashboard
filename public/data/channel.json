@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-20T10:28:45.353Z",
+  "fetched_at": "2026-12-20T15:48:33.909Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-20T10:28:46.558Z",
+  "channel_read_at": "2026-12-20T15:48:34.295Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -13,16 +13,27 @@
     "subscribers": "6",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "21"
+    "video_count": "22"
   },
   "videos": [
+    {
+      "id": "iAl4B-sPwSc",
+      "title": "«فيرجسون قال إنه عمره ما شافه بيلعب».. فين دلوقتي؟ | بيبي - انت فين يا نجم",
+      "published_at": "2026-12-20T15:00:06+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/iAl4B-sPwSc/hqdefault.jpg",
+      "views": "154",
+      "likes": "2",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "fGLP7ZJQT5Y",
       "title": "كابتن شنب · قصة موسى ديمبيليه — ست شهور مفيش حد خد منه الكورة",
       "published_at": "2026-12-19T16:00:07+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/fGLP7ZJQT5Y/hqdefault.jpg",
-      "views": "1",
+      "views": "0",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -44,7 +55,7 @@
       "published_at": "2026-12-18T15:00:07+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/q0UWDxYYYMM/hqdefault.jpg",
-      "views": "453",
+      "views": "479",
       "likes": "3",
       "comments": null,
       "privacy": "public"
@@ -167,17 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/tJDuWuvKAp8/hqdefault.jpg",
       "views": "177",
       "likes": "1",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "Ebj3_2r0NuY",
-      "title": "رجع سانتوس.. وأنقذهم من الهبوط",
-      "published_at": "2026-12-11T16:00:05+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/Ebj3_2r0NuY/hqdefault.jpg",
-      "views": "1182",
-      "likes": "13",
       "comments": null,
       "privacy": "public"
     }
