@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-20T15:48:33.909Z",
+  "fetched_at": "2026-12-20T19:39:30.130Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-20T15:48:34.295Z",
+  "channel_read_at": "2026-12-20T19:39:30.594Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -10,20 +10,31 @@
     "description": "",
     "avatar": "https://yt3.googleusercontent.com/FxiTzDwBdT7MrnUkrYrJi67K34VDk2Kg26wRIxP3LdmxA_ZIRcSof13VufBnHOhWCVLuaoIuMg=s900-c-k-c0x00ffffff-no-rj",
     "banner": null,
-    "subscribers": "6",
+    "subscribers": "7",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "22"
+    "video_count": "23"
   },
   "videos": [
+    {
+      "id": "bmtTm1x_614",
+      "title": "«واحد وتلاتين مرة ورا بعض».. فين دلوقتي؟ | ديمبيليه - انت فين يا نجم",
+      "published_at": "2026-12-20T16:00:39+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/bmtTm1x_614/hqdefault.jpg",
+      "views": "775",
+      "likes": "5",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "iAl4B-sPwSc",
       "title": "«فيرجسون قال إنه عمره ما شافه بيلعب».. فين دلوقتي؟ | بيبي - انت فين يا نجم",
       "published_at": "2026-12-20T15:00:06+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/iAl4B-sPwSc/hqdefault.jpg",
-      "views": "154",
-      "likes": "2",
+      "views": "552",
+      "likes": "8",
       "comments": null,
       "privacy": "public"
     },
@@ -33,7 +44,7 @@
       "published_at": "2026-12-19T16:00:07+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/fGLP7ZJQT5Y/hqdefault.jpg",
-      "views": "0",
+      "views": "1",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -44,7 +55,7 @@
       "published_at": "2026-12-19T15:00:15+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/Bf9jRLrt0Qw/hqdefault.jpg",
-      "views": "25",
+      "views": "26",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -55,7 +66,7 @@
       "published_at": "2026-12-18T15:00:07+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/q0UWDxYYYMM/hqdefault.jpg",
-      "views": "479",
+      "views": "530",
       "likes": "3",
       "comments": null,
       "privacy": "public"
@@ -132,7 +143,7 @@
       "published_at": "2026-12-14T15:00:38+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/7bbhbUX1rYM/hqdefault.jpg",
-      "views": "242",
+      "views": "245",
       "likes": "1",
       "comments": null,
       "privacy": "public"
@@ -166,17 +177,6 @@
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/fCXZtdkSgHk/hqdefault.jpg",
       "views": "2",
-      "likes": "1",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "tJDuWuvKAp8",
-      "title": "أجمل هدف في مونديال 2014.. فين دلوقتي؟ | جيمس رودريغيز - انت فين يا نجم",
-      "published_at": "2026-12-12T15:00:33+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/tJDuWuvKAp8/hqdefault.jpg",
-      "views": "177",
       "likes": "1",
       "comments": null,
       "privacy": "public"
