@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-21T08:46:34.208Z",
+  "fetched_at": "2026-12-21T18:17:02.457Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-21T08:46:34.606Z",
+  "channel_read_at": "2026-12-21T18:17:02.999Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -10,12 +10,34 @@
     "description": "",
     "avatar": "https://yt3.googleusercontent.com/FxiTzDwBdT7MrnUkrYrJi67K34VDk2Kg26wRIxP3LdmxA_ZIRcSof13VufBnHOhWCVLuaoIuMg=s900-c-k-c0x00ffffff-no-rj",
     "banner": null,
-    "subscribers": "7",
+    "subscribers": "9",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "23"
+    "video_count": "25"
   },
   "videos": [
+    {
+      "id": "EOdTM_hD9nk",
+      "title": "«الكورة مبتفلتش من الواد ده».. فين دلوقتي؟ | ديمبيليه - انت فين يا نجم",
+      "published_at": "2026-12-21T16:00:32+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/EOdTM_hD9nk/hqdefault.jpg",
+      "views": "169",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
+      "id": "M6tUbJLXYDI",
+      "title": "«ألمانيا شايفاه وريث أوزيل».. فين دلوقتي؟ | يوليان دراكسلر - انت فين يا نجم",
+      "published_at": "2026-12-21T15:00:07+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/M6tUbJLXYDI/hqdefault.jpg",
+      "views": "125",
+      "likes": "2",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "bmtTm1x_614",
       "title": "«واحد وتلاتين مرة ورا بعض».. فين دلوقتي؟ | ديمبيليه - انت فين يا نجم",
@@ -33,7 +55,7 @@
       "published_at": "2026-12-20T15:00:06+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/iAl4B-sPwSc/hqdefault.jpg",
-      "views": "834",
+      "views": "833",
       "likes": "8",
       "comments": null,
       "privacy": "public"
@@ -55,8 +77,8 @@
       "published_at": "2026-12-19T15:00:15+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/Bf9jRLrt0Qw/hqdefault.jpg",
-      "views": "26",
-      "likes": "0",
+      "views": "27",
+      "likes": "1",
       "comments": null,
       "privacy": "public"
     },
@@ -66,7 +88,7 @@
       "published_at": "2026-12-18T15:00:07+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/q0UWDxYYYMM/hqdefault.jpg",
-      "views": "530",
+      "views": "531",
       "likes": "3",
       "comments": null,
       "privacy": "public"
@@ -156,28 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/axPS0-gq_8Q/hqdefault.jpg",
       "views": "76",
       "likes": "0",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "VtLsdrjWL7k",
-      "title": "تلات دوري أبطال.. فين دلوقتي؟ | كيلور نافاس - انت فين يا نجم",
-      "published_at": "2026-12-13T15:00:31+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/VtLsdrjWL7k/hqdefault.jpg",
-      "views": "270",
-      "likes": "2",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "fCXZtdkSgHk",
-      "title": "كابتن شنب · قصة أدريانو — التليفون اللي كسّر الإمبراطور | هو فيه توقف دولي هنا ولا ايه؟",
-      "published_at": "2026-12-12T16:00:18+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/fCXZtdkSgHk/hqdefault.jpg",
-      "views": "2",
-      "likes": "1",
       "comments": null,
       "privacy": "public"
     }
