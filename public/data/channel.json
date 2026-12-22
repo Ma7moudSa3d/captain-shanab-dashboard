@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-22T00:50:24.903Z",
-  "stale": true,
+  "fetched_at": "2026-12-22T15:08:32.348Z",
+  "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-22T00:50:25.437Z",
+  "channel_read_at": "2026-12-22T15:08:32.967Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -13,9 +13,20 @@
     "subscribers": "9",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "25"
+    "video_count": "26"
   },
   "videos": [
+    {
+      "id": "nq6OyX8xNKs",
+      "title": "ابن أتلتيكو بـ400 ماتش.. فين دلوقتي؟ | ساؤول نيغيز - انت فين يا نجم",
+      "published_at": "2026-12-22T15:00:33+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/nq6OyX8xNKs/hqdefault.jpg",
+      "views": "0",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "EOdTM_hD9nk",
       "title": "«الكورة مبتفلتش من الواد ده».. فين دلوقتي؟ | ديمبيليه - انت فين يا نجم",
@@ -33,7 +44,7 @@
       "published_at": "2026-12-21T15:00:07+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/M6tUbJLXYDI/hqdefault.jpg",
-      "views": "288",
+      "views": "289",
       "likes": "3",
       "comments": null,
       "privacy": "public"
@@ -44,7 +55,7 @@
       "published_at": "2026-12-20T16:00:39+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/bmtTm1x_614/hqdefault.jpg",
-      "views": "1059",
+      "views": "1065",
       "likes": "3",
       "comments": null,
       "privacy": "public"
@@ -55,7 +66,7 @@
       "published_at": "2026-12-20T15:00:06+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/iAl4B-sPwSc/hqdefault.jpg",
-      "views": "834",
+      "views": "839",
       "likes": "8",
       "comments": null,
       "privacy": "public"
@@ -99,7 +110,7 @@
       "published_at": "2026-12-17T15:00:16+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/vUp-R-DZ4JU/hqdefault.jpg",
-      "views": "218",
+      "views": "221",
       "likes": "2",
       "comments": null,
       "privacy": "public"
@@ -169,18 +180,6 @@
       "likes": "1",
       "comments": null,
       "privacy": "public"
-    },
-    {
-      "id": "axPS0-gq_8Q",
-      "title": "جدته كانت مورينيو قبل مورينيو.. اتنين أتوبيس في عز الحر",
-      "published_at": "2026-12-13T16:00:07+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/axPS0-gq_8Q/hqdefault.jpg",
-      "views": "76",
-      "likes": "0",
-      "comments": null,
-      "privacy": "public"
     }
-  ],
-  "last_error": "feed 503"
+  ]
 }
