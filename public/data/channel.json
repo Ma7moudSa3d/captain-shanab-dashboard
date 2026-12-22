@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-22T15:08:32.348Z",
+  "fetched_at": "2026-12-22T20:54:26.933Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-22T15:08:32.967Z",
+  "channel_read_at": "2026-12-22T20:54:27.320Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -10,19 +10,41 @@
     "description": "",
     "avatar": "https://yt3.googleusercontent.com/FxiTzDwBdT7MrnUkrYrJi67K34VDk2Kg26wRIxP3LdmxA_ZIRcSof13VufBnHOhWCVLuaoIuMg=s900-c-k-c0x00ffffff-no-rj",
     "banner": null,
-    "subscribers": "9",
+    "subscribers": "10",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "26"
+    "video_count": "28"
   },
   "videos": [
+    {
+      "id": "YojmO5AKKTI",
+      "title": "«ديمبيليه فاضل؟».. فين دلوقتي؟ | ديمبيليه - انت فين يا نجم",
+      "published_at": "2026-12-22T17:00:37+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/YojmO5AKKTI/hqdefault.jpg",
+      "views": "56",
+      "likes": "1",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
+      "id": "Z0TymEwtJVU",
+      "title": "كابتن شنب · قصة ويلفريد زاها — كل حاجة كبيرة حصلت وهو مش موجود",
+      "published_at": "2026-12-22T16:00:12+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/Z0TymEwtJVU/hqdefault.jpg",
+      "views": "2",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "nq6OyX8xNKs",
       "title": "ابن أتلتيكو بـ400 ماتش.. فين دلوقتي؟ | ساؤول نيغيز - انت فين يا نجم",
       "published_at": "2026-12-22T15:00:33+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/nq6OyX8xNKs/hqdefault.jpg",
-      "views": "0",
+      "views": "35",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -44,7 +66,7 @@
       "published_at": "2026-12-21T15:00:07+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/M6tUbJLXYDI/hqdefault.jpg",
-      "views": "289",
+      "views": "294",
       "likes": "3",
       "comments": null,
       "privacy": "public"
@@ -55,7 +77,7 @@
       "published_at": "2026-12-20T16:00:39+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/bmtTm1x_614/hqdefault.jpg",
-      "views": "1065",
+      "views": "1072",
       "likes": "3",
       "comments": null,
       "privacy": "public"
@@ -66,7 +88,7 @@
       "published_at": "2026-12-20T15:00:06+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/iAl4B-sPwSc/hqdefault.jpg",
-      "views": "839",
+      "views": "842",
       "likes": "8",
       "comments": null,
       "privacy": "public"
@@ -143,7 +165,7 @@
       "published_at": "2026-12-15T15:00:36+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/pTFYIkvEXEY/hqdefault.jpg",
-      "views": "35",
+      "views": "36",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -156,28 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/vm3pnKAZXXE/hqdefault.jpg",
       "views": "137",
       "likes": "0",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "0-0vX-f3WmM",
-      "title": "سيدورف قاله سيبه للولد.. وأدريانو ضربها في البرنابيو",
-      "published_at": "2026-12-14T16:00:14+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/0-0vX-f3WmM/hqdefault.jpg",
-      "views": "73",
-      "likes": "0",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "7bbhbUX1rYM",
-      "title": "فيديوهاته لبست النت وعنده 14 سنة.. فين دلوقتي؟ | هاشم مستور - انت فين يا نجم",
-      "published_at": "2026-12-14T15:00:38+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/7bbhbUX1rYM/hqdefault.jpg",
-      "views": "246",
-      "likes": "1",
       "comments": null,
       "privacy": "public"
     }
