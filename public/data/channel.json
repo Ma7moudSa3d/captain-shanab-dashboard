@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-24T14:58:41.124Z",
+  "fetched_at": "2026-12-24T20:35:41.352Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-24T14:58:41.875Z",
+  "channel_read_at": "2026-12-24T20:35:42.552Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -17,12 +17,23 @@
   },
   "videos": [
     {
+      "id": "RShoCcDgq0I",
+      "title": "فيرجسون شافه أحسن موهبة.. فين دلوقتي؟ | رافيل موريسون - انت فين يا نجم",
+      "published_at": "2026-12-24T15:00:29+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/RShoCcDgq0I/hqdefault.jpg",
+      "views": "22",
+      "likes": "1",
+      "comments": null,
+      "privacy": "public"
+    },
+    {
       "id": "VE_KStXxfy4",
       "title": "أغلى مراهق في تاريخ الكورة وقتها.. فين دلوقتي؟ | مارسيال - انت فين يا نجم",
       "published_at": "2026-12-23T15:00:10+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/VE_KStXxfy4/hqdefault.jpg",
-      "views": "26",
+      "views": "28",
       "likes": "1",
       "comments": null,
       "privacy": "public"
@@ -33,7 +44,7 @@
       "published_at": "2026-12-22T17:00:37+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/YojmO5AKKTI/hqdefault.jpg",
-      "views": "129",
+      "views": "132",
       "likes": "1",
       "comments": null,
       "privacy": "public"
@@ -55,7 +66,7 @@
       "published_at": "2026-12-22T15:00:33+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/nq6OyX8xNKs/hqdefault.jpg",
-      "views": "46",
+      "views": "47",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -88,7 +99,7 @@
       "published_at": "2026-12-20T16:00:39+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/bmtTm1x_614/hqdefault.jpg",
-      "views": "1072",
+      "views": "1074",
       "likes": "3",
       "comments": null,
       "privacy": "public"
@@ -166,17 +177,6 @@
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/rX1MmcA6tOQ/hqdefault.jpg",
       "views": "9",
-      "likes": "0",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "pTFYIkvEXEY",
-      "title": "كان بيفرح في كل هدف.. فين دلوقتي؟ | لينغارد - انت فين يا نجم",
-      "published_at": "2026-12-15T15:00:36+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/pTFYIkvEXEY/hqdefault.jpg",
-      "views": "36",
       "likes": "0",
       "comments": null,
       "privacy": "public"
