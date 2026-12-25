@@ -1,16 +1,16 @@
 {
-  "fetched_at": "2026-12-25T14:55:29.706Z",
+  "fetched_at": "2026-12-25T20:30:19.725Z",
   "stale": false,
   "source": "tiktok-profile",
   "profile": {
     "handle": "@captain.shanab",
     "nickname": "كابتن شنب",
     "url": "https://www.tiktok.com/@captain.shanab",
-    "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/865267c2470259a6af55781f9d338d9f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=1a6b6bc9&x-expires=1798380000&x-signature=%2FDJCOHPLP1gwNMKkYhqkJguW0lA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5"
+    "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/865267c2470259a6af55781f9d338d9f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=5581e294&x-expires=1798401600&x-signature=8n60ixcd6qn8TNVG6ggY2cbZXzc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8"
   },
   "stats": {
     "followers": "0",
     "likes": "7",
-    "videos": "22"
+    "videos": "23"
   }
 }
