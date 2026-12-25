@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-24T20:35:41.352Z",
+  "fetched_at": "2026-12-25T00:45:13.513Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-24T20:35:42.552Z",
+  "channel_read_at": "2026-12-25T00:45:13.907Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -13,7 +13,7 @@
     "subscribers": "10",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "29"
+    "video_count": "30"
   },
   "videos": [
     {
@@ -22,7 +22,7 @@
       "published_at": "2026-12-24T15:00:29+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/RShoCcDgq0I/hqdefault.jpg",
-      "views": "22",
+      "views": "26",
       "likes": "1",
       "comments": null,
       "privacy": "public"
