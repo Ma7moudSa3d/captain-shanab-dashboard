@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-27T08:42:24.952Z",
+  "fetched_at": "2026-12-27T15:44:57.582Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-27T08:42:25.697Z",
+  "channel_read_at": "2026-12-27T15:44:58.090Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -13,16 +13,27 @@
     "subscribers": "10",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "32"
+    "video_count": "33"
   },
   "videos": [
+    {
+      "id": "cWmfjyUHMbU",
+      "title": "«من نص نهائي الأبطال للدرجة التانية».. فين دلوقتي؟ | دوني فان دي بيك - انت فين يا نجم",
+      "published_at": "2026-12-27T15:00:28+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/cWmfjyUHMbU/hqdefault.jpg",
+      "views": "1",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "V6aPS7QRZBs",
       "title": "هداف هولندا التاريخي.. فين دلوقتي؟ | ممفيس ديباي - انت فين يا نجم",
       "published_at": "2026-12-26T15:00:02+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/V6aPS7QRZBs/hqdefault.jpg",
-      "views": "14",
+      "views": "15",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -88,7 +99,7 @@
       "published_at": "2026-12-22T15:00:33+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/nq6OyX8xNKs/hqdefault.jpg",
-      "views": "50",
+      "views": "51",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -167,17 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/q0UWDxYYYMM/hqdefault.jpg",
       "views": "532",
       "likes": "3",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "vUp-R-DZ4JU",
-      "title": "«صاحب أشهر ركنيات في أوروبا».. فين دلوقتي؟ | زياش - انت فين يا نجم",
-      "published_at": "2026-12-17T15:00:16+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/vUp-R-DZ4JU/hqdefault.jpg",
-      "views": "222",
-      "likes": "2",
       "comments": null,
       "privacy": "public"
     }
