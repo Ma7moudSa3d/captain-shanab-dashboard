@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-28T00:03:27.794Z",
-  "stale": true,
+  "fetched_at": "2026-12-28T16:58:54.083Z",
+  "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-28T00:03:28.322Z",
+  "channel_read_at": "2026-12-28T16:58:54.552Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -13,16 +13,27 @@
     "subscribers": "10",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "33"
+    "video_count": "34"
   },
   "videos": [
+    {
+      "id": "k397ziVIyWU",
+      "title": "«سجل جون فوز ليفربول في نهائي كأس العالم للأندية».. فين دلوقتي؟ | فيرمينو - انت فين يا نجم",
+      "published_at": "2026-12-28T15:00:27+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/k397ziVIyWU/hqdefault.jpg",
+      "views": "0",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "cWmfjyUHMbU",
       "title": "«من نص نهائي الأبطال للدرجة التانية».. فين دلوقتي؟ | دوني فان دي بيك - انت فين يا نجم",
       "published_at": "2026-12-27T15:00:28+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/cWmfjyUHMbU/hqdefault.jpg",
-      "views": "20",
+      "views": "22",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -121,7 +132,7 @@
       "published_at": "2026-12-21T15:00:07+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/M6tUbJLXYDI/hqdefault.jpg",
-      "views": "302",
+      "views": "304",
       "likes": "3",
       "comments": null,
       "privacy": "public"
@@ -169,18 +180,6 @@
       "likes": "1",
       "comments": null,
       "privacy": "public"
-    },
-    {
-      "id": "q0UWDxYYYMM",
-      "title": "«برشلونة خده في آخر لحظة».. فين دلوقتي؟ | مالكوم - انت فين يا نجم",
-      "published_at": "2026-12-18T15:00:07+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/q0UWDxYYYMM/hqdefault.jpg",
-      "views": "532",
-      "likes": "3",
-      "comments": null,
-      "privacy": "public"
     }
-  ],
-  "last_error": "feed 503"
+  ]
 }
