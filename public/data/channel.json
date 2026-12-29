@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-29T08:13:14.012Z",
+  "fetched_at": "2026-12-29T16:38:14.715Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-29T08:13:14.391Z",
+  "channel_read_at": "2026-12-29T16:38:15.092Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -13,16 +13,27 @@
     "subscribers": "10",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "34"
+    "video_count": "35"
   },
   "videos": [
+    {
+      "id": "vD4bSEflCRg",
+      "title": "الريال دفعت فيه 60 مليون.. فين دلوقتي؟ | لوكا يوفيتش - انت فين يا نجم",
+      "published_at": "2026-12-29T15:00:10+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/vD4bSEflCRg/hqdefault.jpg",
+      "views": "12",
+      "likes": "1",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "k397ziVIyWU",
       "title": "«سجل جون فوز ليفربول في نهائي كأس العالم للأندية».. فين دلوقتي؟ | فيرمينو - انت فين يا نجم",
       "published_at": "2026-12-28T15:00:27+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/k397ziVIyWU/hqdefault.jpg",
-      "views": "14",
+      "views": "19",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -132,7 +143,7 @@
       "published_at": "2026-12-21T15:00:07+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/M6tUbJLXYDI/hqdefault.jpg",
-      "views": "305",
+      "views": "307",
       "likes": "3",
       "comments": null,
       "privacy": "public"
@@ -167,17 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/fGLP7ZJQT5Y/hqdefault.jpg",
       "views": "2",
       "likes": "0",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "Bf9jRLrt0Qw",
-      "title": "«إنجلترا كلها كانت شايفاه نجمها الجاي».. فين دلوقتي؟ | ديللي آلي - انت فين يا نجم",
-      "published_at": "2026-12-19T15:00:15+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/Bf9jRLrt0Qw/hqdefault.jpg",
-      "views": "31",
-      "likes": "1",
       "comments": null,
       "privacy": "public"
     }
