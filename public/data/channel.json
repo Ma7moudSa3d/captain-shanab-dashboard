@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-30T10:35:11.219Z",
+  "fetched_at": "2026-12-30T18:00:22.838Z",
   "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2026-12-30T10:35:11.557Z",
+  "channel_read_at": "2026-12-30T18:00:23.237Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -13,16 +13,27 @@
     "subscribers": "11",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "35"
+    "video_count": "36"
   },
   "videos": [
+    {
+      "id": "DCORuz2-4ew",
+      "title": "إنجلترا كلها كانت بتتكلم عنه.. فين دلوقتي؟ | أدنان يانوزاي - انت فين يا نجم",
+      "published_at": "2026-12-30T15:00:04+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/DCORuz2-4ew/hqdefault.jpg",
+      "views": "8",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "vD4bSEflCRg",
       "title": "الريال دفعت فيه 60 مليون.. فين دلوقتي؟ | لوكا يوفيتش - انت فين يا نجم",
       "published_at": "2026-12-29T15:00:10+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/vD4bSEflCRg/hqdefault.jpg",
-      "views": "40",
+      "views": "52",
       "likes": "2",
       "comments": null,
       "privacy": "public"
@@ -33,7 +44,7 @@
       "published_at": "2026-12-28T15:00:27+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/k397ziVIyWU/hqdefault.jpg",
-      "views": "20",
+      "views": "21",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -45,7 +56,7 @@
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/cWmfjyUHMbU/hqdefault.jpg",
       "views": "23",
-      "likes": "1",
+      "likes": "0",
       "comments": null,
       "privacy": "public"
     },
@@ -167,17 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/iAl4B-sPwSc/hqdefault.jpg",
       "views": "842",
       "likes": "7",
-      "comments": null,
-      "privacy": "public"
-    },
-    {
-      "id": "fGLP7ZJQT5Y",
-      "title": "كابتن شنب · قصة موسى ديمبيليه — ست شهور مفيش حد خد منه الكورة",
-      "published_at": "2026-12-19T16:00:07+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/fGLP7ZJQT5Y/hqdefault.jpg",
-      "views": "4",
-      "likes": "0",
       "comments": null,
       "privacy": "public"
     }
