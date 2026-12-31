@@ -1,6 +1,6 @@
 {
   "fetched_at": "2026-12-30T23:31:32.779Z",
-  "stale": false,
+  "stale": true,
   "stats_source": "youtube-rss",
   "channel_read_at": "2026-12-30T23:31:33.145Z",
   "channel": {
@@ -181,5 +181,6 @@
       "comments": null,
       "privacy": "public"
     }
-  ]
+  ],
+  "last_error": "feed 503"
 }
