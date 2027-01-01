@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2027-01-01T00:28:06.941Z",
-  "stale": true,
+  "fetched_at": "2027-01-01T16:02:59.985Z",
+  "stale": false,
   "stats_source": "youtube-rss",
-  "channel_read_at": "2027-01-01T00:28:07.399Z",
+  "channel_read_at": "2027-01-01T16:03:00.399Z",
   "channel": {
     "id": "UCrIDts22c7LOnm2c-N4Dfmw",
     "title": "كابتن شنب",
@@ -13,16 +13,27 @@
     "subscribers": "11",
     "hidden_subscriber_count": false,
     "views": null,
-    "video_count": "37"
+    "video_count": "38"
   },
   "videos": [
+    {
+      "id": "5sQHqlKDqFw",
+      "title": "قالوا عليه الجديد بتاع كريستيانو.. فين دلوقتي؟ | جيسي رودريغيز - انت فين يا نجم",
+      "published_at": "2027-01-01T15:00:07+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/5sQHqlKDqFw/hqdefault.jpg",
+      "views": "0",
+      "likes": "0",
+      "comments": null,
+      "privacy": "public"
+    },
     {
       "id": "cxUxFPIE-WE",
       "title": "ساب أوروبا كلها وراح الصين.. فين دلوقتي؟ | أليكس تيكسيرا - انت فين يا نجم",
       "published_at": "2026-12-31T15:00:26+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/cxUxFPIE-WE/hqdefault.jpg",
-      "views": "11",
+      "views": "16",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -33,7 +44,7 @@
       "published_at": "2026-12-30T15:00:04+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/DCORuz2-4ew/hqdefault.jpg",
-      "views": "9",
+      "views": "10",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -132,7 +143,7 @@
       "published_at": "2026-12-22T16:00:12+00:00",
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/Z0TymEwtJVU/hqdefault.jpg",
-      "views": "4",
+      "views": "5",
       "likes": "0",
       "comments": null,
       "privacy": "public"
@@ -169,18 +180,6 @@
       "likes": "3",
       "comments": null,
       "privacy": "public"
-    },
-    {
-      "id": "bmtTm1x_614",
-      "title": "«واحد وتلاتين مرة ورا بعض».. فين دلوقتي؟ | ديمبيليه - انت فين يا نجم",
-      "published_at": "2026-12-20T16:00:39+00:00",
-      "duration": null,
-      "thumbnail": "https://i.ytimg.com/vi/bmtTm1x_614/hqdefault.jpg",
-      "views": "1074",
-      "likes": "3",
-      "comments": null,
-      "privacy": "public"
     }
-  ],
-  "last_error": "feed 503"
+  ]
 }
